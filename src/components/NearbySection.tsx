@@ -1,6 +1,6 @@
 import { cityPlaces } from '@/lib/city-places';
 import { useTranslations, useMessages, useLocale } from 'next-intl';
-import { nearbyGuides } from '@/lib/nearby-guides';
+import { nearbyGuides, nearbyPhotoSrcSet } from '@/lib/nearby-guides';
 
 type NearbyItem = { name: string; note: string };
 
@@ -47,7 +47,7 @@ export default function NearbySection() {
               style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}
             >
               <a href={`/${locale}/nearby/${featuredNearby[i].slug}`} aria-label={item.name}>
-                <img src={featuredNearby[i].image} alt={item.name} loading="lazy" className="w-full h-52 object-cover" />
+                <img src={featuredNearby[i].image} srcSet={nearbyPhotoSrcSet(featuredNearby[i].slug)} alt={item.name} loading="lazy" className="w-full h-52 object-cover" />
               </a>
               <div className="p-6">
               <h3 className="font-display text-xl font-semibold mb-2" style={{ color: 'var(--text-primary)' }}>
@@ -76,7 +76,7 @@ export default function NearbySection() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {Object.entries({...nearbyGuides, ...cityPlaces}).map(([slug, guide]) => {
             return <a key={slug} href={`/${locale}/nearby/${slug}`} className="rounded-2xl overflow-hidden transition-transform hover:-translate-y-1" style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}>
-              <img src={guide.image} alt={guide.name} loading="lazy" className="w-full h-52 object-cover" />
+              <img src={guide.image} srcSet={nearbyPhotoSrcSet(slug)} alt={guide.name} loading="lazy" className="w-full h-52 object-cover" />
               <div className="p-6"><h3 className="font-display text-xl font-semibold mb-2">{guide.localized[locale].title}</h3><p className="text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{guide.localized[locale].intro}</p></div>
             </a>;
           })}

@@ -6,7 +6,7 @@ import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { SITE_URL } from '@/lib/attraction';
-import { nearbyGuides } from '@/lib/nearby-guides';
+import { nearbyGuides, nearbyPhotoSrcSet } from '@/lib/nearby-guides';
 import { nearbyVisitDetails, originalGuideExtras } from '@/lib/nearby-visit-details';
 import { routing } from '@/i18n/routing';
 
@@ -77,7 +77,7 @@ export default async function NearbyGuidePage({ params }: Params) {
           <span className="rounded-full px-4 py-2" style={{ background: 'var(--bg-tertiary)', color: 'var(--text-secondary)' }}>{practical?.duration}</span>
           <a href={guide.maps} target="_blank" rel="noopener noreferrer" className="hover:underline" style={{ color: 'var(--accent)' }}>{extra.reviewsLink}</a>
         </div>
-        <img src={guide.image} alt={guide.name} loading="eager" className="w-full max-h-[430px] object-cover rounded-2xl" />
+        <img src={guide.image} srcSet={nearbyPhotoSrcSet(slug)} alt={guide.name} loading="eager" className="w-full max-h-[430px] object-cover rounded-2xl" />
         <div className="text-xs mt-2 mb-9" style={{ color: 'var(--text-muted)' }}><a href={guide.photoSource} target="_blank" rel="noopener noreferrer" className="hover:underline">{ui.photo} · Wikimedia Commons ↗</a></div>
         <h2 className="font-display text-2xl font-semibold mb-3">{extra.explore}</h2>
         <p className="text-lg leading-relaxed mb-9" style={{ color: 'var(--text-secondary)' }}>{info.intro}</p>

@@ -114,7 +114,7 @@ export default async function HomePage({ params }: PageProps) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: entityJsonLd }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqJsonLd }} />
 
-      <Header />
+      <Header overHero />
       <main>
         <Hero />
         <QuickAccess />

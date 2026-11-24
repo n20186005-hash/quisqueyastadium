@@ -129,3 +129,8 @@ export const nearbyGuides = {
     },
   },
 } as const;
+
+/** Same Commons photograph as the original URL, served locally to avoid media rate limits. */
+export function nearbyPhotoSrcSet(slug: string): string | undefined {
+  return Object.hasOwn(nearbyGuides, slug) ? `/nearby-originals/${slug}.jpg 1x` : undefined;
+}
