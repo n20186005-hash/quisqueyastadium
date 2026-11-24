@@ -23,7 +23,18 @@
             "Desde la acera del reloj de sol caben varios tramos de fachada en la misma vista."
           ]
         ],
-        "timing": "45–75 minutos para combinar el patio y una selección de salas. Reserva el extremo largo si piensas leer los documentos."
+        "timing": "45–75 minutos para combinar el patio y una selección de salas. Reserva el extremo largo si piensas leer los documentos.",
+        "type": "Conjunto administrativo colonial",
+        "hours": "Confirma en la taquilla de Las Damas qué salas abren antes de cruzar el patio.",
+        "fee": "La entrada corresponde a las Casas Reales. El Alcázar, junto a la plaza de España, se visita por separado.",
+        "photography": "Desde el reloj de sol encuadra la fachada larga. En el patio gira hacia el acceso y busca el paso de la calle luminosa a las dependencias interiores.",
+        "lodging": "Desde la plaza de España se llega temprano por Las Damas. Desde el parque Colón el paseo pasa junto a la catedral.",
+        "stops": [
+          "Reloj de sol de Las Damas",
+          "Patio del palacio",
+          "Plaza de España"
+        ],
+        "fieldnote": "Una orden real de 1511 estableció la Audiencia. El plural Casas Reales recuerda funciones distintas: el juez que escuchaba una causa y el gobernador que supervisaba el puerto trabajaban en un mismo sector por razones diferentes."
       },
       "en": {
         "title": "Museum of the Royal Houses",
@@ -40,7 +51,18 @@
             "The pavement by the sundial gives a view across several sections at once."
           ]
         ],
-        "timing": "45–75 minutes to combine the courtyard with selected galleries; allow the longer estimate if you plan to read documents."
+        "timing": "45–75 minutes to combine the courtyard with selected galleries; allow the longer estimate if you plan to read documents.",
+        "type": "Colonial government complex",
+        "hours": "Check the gallery schedule at the Las Damas box office before crossing the courtyard.",
+        "fee": "The museum ticket covers the Royal Houses. The Alcázar across Plaza de España has separate admission.",
+        "photography": "From the sundial frame the long frontage. In the courtyard turn toward the entrance and look for the change from the bright street to the enclosed rooms.",
+        "lodging": "A room near Plaza de España gives an early approach along Las Damas. A stay near Parque Colón adds a walk past the cathedral.",
+        "stops": [
+          "Sundial on Las Damas",
+          "Palace courtyard",
+          "Plaza de España"
+        ],
+        "fieldnote": "A royal order in 1511 established the Audiencia. The name Royal Houses reflects the different offices here: a judge hearing a case and a governor inspecting the port used the same district for quite different work."
       },
       "zh": {
         "title": "王室官署博物馆",
@@ -57,7 +79,18 @@
             "在日晷一侧的人行道上可同时看清多个区段。"
           ]
         ],
-        "timing": "45–75 分钟可看庭院和部分展厅；如要细读文献，请按较长时段安排。"
+        "timing": "45–75 分钟可看庭院和部分展厅；如要细读文献，请按较长时段安排。",
+        "type": "殖民行政建筑群",
+        "hours": "穿过内院前，在拉斯达马斯街售票处确认当天开放的展厅。",
+        "fee": "王室官署的门票适用于本馆。西班牙广场旁的哥伦布宫另行接待。",
+        "photography": "在街对面日晷旁拍下连贯的长立面，再从庭院回望门洞，让照片呈现从明亮街道进入官署内部的变化。",
+        "lodging": "住西班牙广场附近便于一早沿拉斯达马斯街进馆。住哥伦布公园附近则可把大教堂一并排进步行线路。",
+        "stops": [
+          "拉斯达马斯街日晷",
+          "王室官署内院",
+          "西班牙广场"
+        ],
+        "fieldnote": "1511年的王室命令设立了皇家审理院。这里的名称采用复数，正反映出各机构的分工：审理诉讼的法官与监督港口的总督身处同一街区，却承担不同的职责。"
       }
     }
   },
@@ -85,7 +118,18 @@
             "La nave central y las antiguas capillas aún ordenan el interior."
           ]
         ],
-        "timing": "15–25 minutos para observar la nave y leer algunas inscripciones. Durante las ceremonias aguarda la indicación de la guardia."
+        "timing": "15–25 minutos para observar la nave y leer algunas inscripciones. Durante las ceremonias aguarda la indicación de la guardia.",
+        "type": "Mausoleo nacional",
+        "hours": "Espera a que la guardia de honor autorice la entrada. Una ceremonia puede suspenderla aunque las puertas estén abiertas.",
+        "fee": "Pregunta a la guardia antes de contratar un recorrido ofrecido en Las Damas. El servicio del guía es independiente del acceso al monumento.",
+        "photography": "Desde el umbral sigue la bóveda con la mirada. Desde el pasillo permitido observa de lado las inscripciones sin pasar entre los sepulcros.",
+        "lodging": "Alojarse en Las Damas permite llegar antes de los grupos. Desde la plaza de España se puede combinar el Panteón con el frente fluvial.",
+        "stops": [
+          "Esquina de Las Damas",
+          "Nave y capillas laterales",
+          "Fachada de las Casas Reales"
+        ],
+        "fieldnote": "Entre su etapa de iglesia y su conversión en panteón, el edificio sirvió de teatro y almacén de tabaco. Desde la nave se entiende cómo un espacio largo y despejado pudo admitir usos tan distintos."
       },
       "en": {
         "title": "National Pantheon",
@@ -102,7 +146,18 @@
             "The nave and former side chapels still shape the interior."
           ]
         ],
-        "timing": "15–25 minutes for the nave and a selection of inscriptions. During ceremonies wait for the guard’s direction."
+        "timing": "15–25 minutes for the nave and a selection of inscriptions. During ceremonies wait for the guard’s direction.",
+        "type": "National mausoleum",
+        "hours": "Wait for the honour guard to admit visitors. A ceremony can interrupt access even if the doors are open.",
+        "fee": "Check with the guard before joining a tour sold on Las Damas. A guide’s charge is separate from access to the monument.",
+        "photography": "At the door look up along the vault. From the public aisle take a side view of the memorial inscriptions without walking between the tombs.",
+        "lodging": "Choose Las Damas to visit before tour groups or Plaza de España to pair the mausoleum with the waterfront.",
+        "stops": [
+          "Las Damas junction",
+          "Nave and side chapels",
+          "Royal Houses frontage"
+        ],
+        "fieldnote": "Between its life as a church and its conversion into a mausoleum the building served as a theatre and a tobacco store. Seen from the nave, the long open interior helps explain how the same shell accommodated such different uses."
       },
       "zh": {
         "title": "国家先贤祠",
@@ -119,7 +174,18 @@
             "中殿与两侧小堂仍清晰可辨。"
           ]
         ],
-        "timing": "15–25 分钟可看中殿并阅读部分铭文；仪式期间须等候卫兵指引。"
+        "timing": "15–25 分钟可看中殿并阅读部分铭文；仪式期间须等候卫兵指引。",
+        "type": "国家陵寝",
+        "hours": "在门槛外等仪仗卫队示意。即使门已打开，纪念仪式期间也可能暂停接待。",
+        "fee": "在拉斯达马斯街接受付费导览前，先向卫兵核实进入安排。讲解与纪念设施的参观是两项不同的服务。",
+        "photography": "从门口沿拱顶纵深取景，再从开放通道侧看两旁铭文；无需进入墓位之间，也不要阻挡仪仗路线。",
+        "lodging": "住拉斯达马斯街方便在旅行团抵达前参观。住西班牙广场一带可顺路步行到奥萨马河边。",
+        "stops": [
+          "拉斯达马斯街口",
+          "中殿及侧堂",
+          "王室官署外立面"
+        ],
+        "fieldnote": "在用作教堂之后、改为陵寝之前，这座建筑还曾是剧场和烟草仓库。从中殿往里看，长而开敞的内部空间，正是同一副建筑外壳能够承担这些不同用途的原因。"
       }
     }
   },
@@ -147,7 +213,18 @@
             "Las fechas y nombres de la familia dan contexto a la etapa política posterior."
           ]
         ],
-        "timing": "35–55 minutos para seguir la historia familiar y la política. Reserva más si concertaste una visita guiada con el Instituto."
+        "timing": "35–55 minutos para seguir la historia familiar y la política. Reserva más si concertaste una visita guiada con el Instituto.",
+        "type": "Museo de la independencia",
+        "hours": "El Instituto Duartiano anuncia martes a domingo, 09:00–17:00. Las visitas guiadas se coordinan con el instituto.",
+        "fee": "Antes de llegar con un grupo escolar, consulta en recepción la entrada y las condiciones del grupo.",
+        "photography": "Fotografía primero la fachada numerada. En las salas compara los apellidos de los objetos familiares con los de los documentos políticos; pregunta antes de fotografiar dentro.",
+        "lodging": "El sector norte de la Ciudad Colonial acorta el paseo al museo y a Santa Bárbara. Desde la plaza de España también se puede regresar por el río.",
+        "stops": [
+          "Plaza de España",
+          "Casa numerada en Isabel la Católica",
+          "Salas familiares y de independencia"
+        ],
+        "fieldnote": "Conviene seguir dos cronologías: el domicilio cuenta dónde creció Duarte, mientras que las salas políticas siguen al grupo que ayudó a organizar. Un objeto de familia y un documento público pueden pertenecer a una vida sin narrar el mismo episodio."
       },
       "en": {
         "title": "Duarte House Museum",
@@ -164,7 +241,18 @@
             "Family names and dates introduce the people behind the later political history."
           ]
         ],
-        "timing": "35–55 minutes for the family and political displays. Allow extra for a tour arranged with the Institute."
+        "timing": "35–55 minutes for the family and political displays. Allow extra for a tour arranged with the Institute.",
+        "type": "Independence history museum",
+        "hours": "The Instituto Duartiano lists Tuesday–Sunday, 09:00–17:00. Arrange a guided session directly with the institute.",
+        "fee": "Ask reception about admission and any group arrangements before bringing a school party.",
+        "photography": "First photograph the numbered house frontage. In the permitted galleries compare names on family objects with those in the political displays; ask before using a camera indoors.",
+        "lodging": "A stay on the north side of the colonial city shortens the walk to the museum and Santa Bárbara. Plaza de España also works for a short waterfront return.",
+        "stops": [
+          "Plaza de España",
+          "Numbered house on Isabel la Católica",
+          "Family and independence galleries"
+        ],
+        "fieldnote": "Keep two timelines in view. A family address explains where Duarte grew up, while the political exhibits follow the group he helped organise. A domestic object and a public document can belong to the same life without recording the same kind of event."
       },
       "zh": {
         "title": "杜阿尔特故居博物馆",
@@ -181,9 +269,21 @@
             "先读家庭成员姓名与年代，之后的政治活动就有了背景。"
           ]
         ],
-        "timing": "35–55 分钟可串起家庭与政治生涯两条线索，如预约了研究院导览应另留时间。"
+        "timing": "35–55 分钟可串起家庭与政治生涯两条线索，如预约了研究院导览应另留时间。",
+        "type": "独立史博物馆",
+        "hours": "杜阿尔特研究院公布周二至周日09:00–17:00开放，团体讲解请直接与研究院约定。",
+        "fee": "学校团体出发前先向接待处确认参观收费与团体接待条件。",
+        "photography": "先从街对面拍下有门牌的故居立面。进馆后比较家庭用品与政治文献上的姓氏，室内摄影先问工作人员。",
+        "lodging": "殖民城北部方便步行串联故居和圣巴巴拉教堂。住西班牙广场附近还可在返程沿河散步。",
+        "stops": [
+          "西班牙广场",
+          "伊莎贝尔街的故居门牌",
+          "家庭与独立运动展厅"
+        ],
+        "fieldnote": "参观时可以同时追踪两条时间线。故居地址讲的是杜阿尔特在哪里长大，政治展区讲的是他参与组织的人群。家用品与公开文件虽都涉及同一个人，却记录了截然不同的生活场景。"
       }
-    }
+    },
+    "visitorSource": "https://institutoduartiano.gob.do/preguntas-frecuentes/"
   },
   "museo-casa-tostado": {
     "name": "Museo de la Familia Dominicana del Siglo XIX",
@@ -209,7 +309,18 @@
             "La ventana de dos vanos tallados es la mejor referencia exterior."
           ]
         ],
-        "timing": "30–50 minutos para comparar la ventana, el patio y varias habitaciones amuebladas."
+        "timing": "30–50 minutos para comparar la ventana, el patio y varias habitaciones amuebladas.",
+        "type": "Casa histórica y colección doméstica",
+        "hours": "En la entrada de Arzobispo Meriño confirma qué habitaciones abren antes de iniciar el recorrido.",
+        "fee": "Solicita la entrada de la casa museo. La visita de la catedral cercana no incluye la colección doméstica.",
+        "photography": "Desde la acera opuesta aísla la ventana geminada. Desde el patio abierto mira hacia las habitaciones para mostrar cómo se organizaban los accesos y la luz.",
+        "lodging": "Para entrar temprano conviene el sector al sur de la catedral. Cerca del parque Duarte resulta fácil continuar hasta el convento.",
+        "stops": [
+          "Costado sur de la catedral",
+          "Ventana geminada de Padre Billini",
+          "Patio interior"
+        ],
+        "fieldnote": "La abertura doble del piso alto es gótica, mientras que la colección recrea un hogar muy posterior. Mira primero la talla de piedra y después el mobiliario: el edificio y las salas conservan tiempos distintos."
       },
       "en": {
         "title": "Casa del Tostado: Dominican Family Museum",
@@ -226,7 +337,18 @@
             "The two carved openings of the window make the frontage easy to recognise."
           ]
         ],
-        "timing": "30–50 minutes to compare the carved window, courtyard and several furnished rooms."
+        "timing": "30–50 minutes to compare the carved window, courtyard and several furnished rooms.",
+        "type": "Historic house and domestic collection",
+        "hours": "Use the museum entrance on Arzobispo Meriño and check the open rooms before committing to a tour.",
+        "fee": "Ask at the house museum for its own ticket. Admission to the nearby cathedral does not cover the household collection.",
+        "photography": "Use the opposite pavement to isolate the twin window. From the open courtyard look back toward the rooms to show how doors and light shaped domestic life.",
+        "lodging": "For an early visit choose the streets south of the cathedral; staying by Parque Duarte also makes the nearby convent an easy second stop.",
+        "stops": [
+          "Cathedral south side",
+          "Twin window at Padre Billini",
+          "Interior courtyard"
+        ],
+        "fieldnote": "The paired opening upstairs is a Gothic feature, while the collection reconstructs a much later home. Look at the stone frame first and then the household furniture: the architecture and the display each preserve a different century."
       },
       "zh": {
         "title": "托斯塔多之家与多米尼加家庭博物馆",
@@ -243,7 +365,18 @@
             "同一窗框内的两个石雕窗洞是外观标志。"
           ]
         ],
-        "timing": "30–50 分钟可比较雕窗、庭院与数间布置了家具的房间。"
+        "timing": "30–50 分钟可比较雕窗、庭院与数间布置了家具的房间。",
+        "type": "历史住宅与家庭生活收藏",
+        "hours": "从梅里尼奥街的博物馆入口核实哪些房间开放，再安排参观顺序。",
+        "fee": "在故居售票处单独查询门票。附近大教堂的参观并不包含住宅内的陈设。",
+        "photography": "在对面人行道拍雕花双窗。进入开放内院后回望各房间，留意门窗怎样把日光引进当年的起居空间。",
+        "lodging": "住大教堂以南便于早到；住杜阿尔特公园附近，则可以在看完故居后顺路前往多明我会修院。",
+        "stops": [
+          "大教堂南侧",
+          "比利尼街双联窗",
+          "住宅内院"
+        ],
+        "fieldnote": "楼上的双联窗保留哥特式建筑细节，而室内家具呈现后世家庭的生活。先看窗框石雕，再看室内陈设，便能将住宅结构的年代与展览叙述的年代区别开来。"
       }
     }
   },
@@ -271,7 +404,18 @@
             "Comprueba el nombre de la sala además de la fecha y la hora; la casa organiza varias actividades."
           ]
         ],
-        "timing": "15–30 minutos para leer la cartelera y ver una muestra breve. Para una función suma su duración anunciada."
+        "timing": "15–30 minutos para leer la cartelera y ver una muestra breve. Para una función suma su duración anunciada.",
+        "type": "Espacio escénico independiente",
+        "hours": "Consulta fecha y sala en la cartelera. Una exposición diurna y un concierto nocturno pueden tener accesos y horarios distintos.",
+        "fee": "Pide en taquilla el precio del evento concreto. Visitar la galería no reserva una butaca.",
+        "photography": "Desde el acceso encuadra la cartelera junto al nombre de la casa. En la galería pregunta antes de fotografiar obras; durante la función guarda la cámara salvo autorización.",
+        "lodging": "Para una función nocturna conviene alojarse a pie de Padre Billini. Consulta con el alojamiento cómo regresar después del último acto.",
+        "stops": [
+          "Esquina de Padre Billini",
+          "Cartelera del número 110",
+          "Galería o sala reservada"
+        ],
+        "fieldnote": "La casa nació del deseo de un grupo de actores jóvenes de contar con una escena independiente. La cartelera permite ver esa herencia: una muestra fotográfica, un concierto y una obra teatral requieren montajes distintos aun compartiendo dirección."
       },
       "en": {
         "title": "Casa de Teatro arts centre",
@@ -288,7 +432,18 @@
             "Read the room name as well as the date and time because several activities can share the house."
           ]
         ],
-        "timing": "15–30 minutes for the programme and a short exhibition stop. Add the advertised running time for a performance."
+        "timing": "15–30 minutes for the programme and a short exhibition stop. Add the advertised running time for a performance.",
+        "type": "Independent performance venue",
+        "hours": "Use the programme for the date and the room. A daytime exhibition and an evening concert have different doors and start times.",
+        "fee": "Ask the Casa de Teatro desk for the named event price. A gallery visit does not reserve a performance seat.",
+        "photography": "From the entrance, include the day’s programme with the house name. In the gallery ask before photographing works; leave the camera away during a performance unless authorised.",
+        "lodging": "Choose a room within walking distance of Padre Billini for an evening performance. Ask your accommodation about a return after the last curtain.",
+        "stops": [
+          "Padre Billini corner",
+          "Programme at number 110",
+          "Gallery or booked hall"
+        ],
+        "fieldnote": "The house grew out of a group of young performers seeking an independent stage. The daily programme is a good guide to that history: a photographic exhibition, a music set and a play need different arrangements even when they share this address."
       },
       "zh": {
         "title": "剧院之家文化中心",
@@ -305,7 +460,18 @@
             "除了日期和时间，还要看厅名，同一天可能有几场不同活动。"
           ]
         ],
-        "timing": "15–30 分钟可看节目单和小展览；观看演出须另外计算节目时长。"
+        "timing": "15–30 分钟可看节目单和小展览；观看演出须另外计算节目时长。",
+        "type": "独立演艺空间",
+        "hours": "节目单上要同时看日期和房间。白天展览与夜间音乐会的入口、开始时间可能不同。",
+        "fee": "向剧场售票处查所选演出的价格。参观展览不等于订到了演出座位。",
+        "photography": "从入口把当天节目单与剧场招牌一起拍下。在展厅拍作品前先询问；演出期间依当场规定收起相机。",
+        "lodging": "看夜场可住比利尼街步行范围内，订房时先确认散场后如何返回住处。",
+        "stops": [
+          "比利尼街转角",
+          "110号入口节目栏",
+          "展厅或已订演出厅"
+        ],
+        "fieldnote": "剧场起源于一群年轻演员寻找独立舞台的愿望。当天节目栏仍能说明这种传统：一场摄影展、一场音乐演出和一出戏可以共用同一地址，却需要完全不同的场地安排。"
       }
     }
   },
@@ -333,7 +499,18 @@
             "Es mejor reservar tiempo para probar una actividad y comentar el resultado en familia."
           ]
         ],
-        "timing": "50–90 minutos para seguir las actividades familiares sin correr entre salas. Los grupos escolares deben consultar su turno."
+        "timing": "50–90 minutos para seguir las actividades familiares sin correr entre salas. Los grupos escolares deben consultar su turno.",
+        "type": "Museo infantil interactivo",
+        "hours": "Consulta con el equipo visitante qué sesión admite público en tu fecha, sobre todo cuando haya grupos escolares.",
+        "fee": "El directorio nacional de museos indica RD$150 de entrada general. Confirma la tarifa de grupos al reservar.",
+        "photography": "Encuadra la Casa de Bastidas desde Las Damas. Con permiso, fotografía en la actividad el material o el resultado del experimento propio sin incluir a otros niños.",
+        "lodging": "Un alojamiento cerca del parque Colón permite volver a descansar en familia; desde Las Damas la recepción queda en el mismo circuito.",
+        "stops": [
+          "Acceso de la Casa de Bastidas",
+          "Recepción familiar",
+          "Sala interactiva y patio"
+        ],
+        "fieldnote": "Prueba una actividad antes de pasar a la siguiente. Ante luces o espejos cambia solo la posición del observador y pide al niño que anticipe qué cambiará en el reflejo. Repetir la prueba da más sentido al recorrido que acumular salas."
       },
       "en": {
         "title": "Trampolín Children’s Museum",
@@ -350,7 +527,18 @@
             "Allow time to try one activity twice and discuss the result as a family."
           ]
         ],
-        "timing": "50–90 minutes to take part without racing between rooms. School groups should check their allocated session."
+        "timing": "50–90 minutes to take part without racing between rooms. School groups should check their allocated session.",
+        "type": "Children’s discovery museum",
+        "hours": "Contact the visitor team about the public session on your date, especially when school groups are booked.",
+        "fee": "The national museum directory lists general admission at RD$150. Confirm the group rate separately when reserving.",
+        "photography": "Frame Casa de Bastidas from Las Damas. At an activity station photograph the materials or the result of your own experiment with permission, keeping other children out of frame.",
+        "lodging": "Lodging near Parque Colón allows a short return for a family break; Las Damas puts the reception within the same walking circuit.",
+        "stops": [
+          "Casa de Bastidas doorway",
+          "Family reception",
+          "One interactive gallery and the courtyard"
+        ],
+        "fieldnote": "Try one small experiment before moving on. In a light or mirror activity, change only where you stand and ask a child to predict what will move in the reflection. Repeating the test gives the visit a clearer thread than ticking off every room."
       },
       "zh": {
         "title": "特兰波林儿童博物馆",
@@ -367,9 +555,21 @@
             "留时间重复一项实验、一起讨论结果，更适合带孩子参观。"
           ]
         ],
-        "timing": "50–90 分钟可从容完成亲子体验；学校团体请先核对分配的时段。"
+        "timing": "50–90 分钟可从容完成亲子体验；学校团体请先核对分配的时段。",
+        "type": "儿童互动博物馆",
+        "hours": "向接待人员问清当天散客场次。遇学校包场尤其需要先联系。",
+        "fee": "国家博物馆名录列出的普通票为150多米尼加比索。预约学校团体时另询团体价。",
+        "photography": "在拉斯达马斯街拍下巴斯蒂达斯宅邸。在活动台经允许可拍自己实验所用材料与结果，避开其他家庭的孩子。",
+        "lodging": "住哥伦布公园附近便于带孩子中途回房休息。住拉斯达马斯街则可将博物馆排在同一条步行线上。",
+        "stops": [
+          "巴斯蒂达斯宅邸入口",
+          "家庭接待处",
+          "互动展厅与庭院"
+        ],
+        "fieldnote": "挑一项小实验做两次。遇到光线或镜面装置时，先只改变观察者站的位置，让孩子预判倒影中的什么会移动，再实际验证。这样比赶着走遍每个展厅更能看懂展览的设计。"
       }
-    }
+    },
+    "visitorSource": "https://museosrd.gob.do/museos/museo-infantil-trampolin/"
   },
   "museo-mundo-ambar": {
     "name": "Museo Mundo del Ámbar",
@@ -395,7 +595,18 @@
             "Mira la pieza desde más de un ángulo bajo la iluminación de la vitrina, sin tocarla."
           ]
         ],
-        "timing": "25–40 minutos para comparar material en bruto, inclusiones y piezas terminadas. Una demostración amplía la visita."
+        "timing": "25–40 minutos para comparar material en bruto, inclusiones y piezas terminadas. Una demostración amplía la visita.",
+        "type": "Colección de ámbar y taller",
+        "hours": "Confirma el horario de exposición de la sede de Santo Domingo; existe otra sede en La Romana.",
+        "fee": "Pregunta por la entrada a la exposición antes del área comercial. Las joyas y los servicios del taller se pagan aparte.",
+        "photography": "Toma la esquina como foto de ubicación. En la sala aprovecha la luz de la vitrina y muévete de lado para distinguir una inclusión sin reflejo del flash.",
+        "lodging": "El tramo norte de Arzobispo Meriño conviene para una mañana de museos. Desde la catedral reserva tiempo para caminar hacia el norte por el casco antiguo.",
+        "stops": [
+          "Esquina de Restauración",
+          "Recepción del museo",
+          "Piezas brutas y pulidas"
+        ],
+        "fieldnote": "Una superficie pulida deja pasar la luz de manera distinta a una corteza en bruto. Sigue una inclusión al cambiar de posición: si la mancha luminosa se desplaza, pero la inclusión permanece, habrás separado el reflejo de lo que quedó dentro de la resina."
       },
       "en": {
         "title": "Amber World Museum",
@@ -412,7 +623,18 @@
             "Look from different angles under the case lighting without touching the specimen."
           ]
         ],
-        "timing": "25–40 minutes to compare rough resin, inclusions and finished pieces. A demonstration adds time."
+        "timing": "25–40 minutes to compare rough resin, inclusions and finished pieces. A demonstration adds time.",
+        "type": "Amber collection and workshop",
+        "hours": "Confirm exhibition hours for the Santo Domingo branch; the museum also has a location in La Romana.",
+        "fee": "Ask for exhibition admission before entering the retail space. Jewellery purchases and workshop services are separate.",
+        "photography": "Take the street corner as a location photograph. In the display room use the case lighting, moving sideways to make an inclusion stand out without a flash reflection.",
+        "lodging": "The northern part of Arzobispo Meriño suits a museum-focused morning. From the cathedral allow time to walk north through the colonial grid.",
+        "stops": [
+          "Restauración corner",
+          "Museum reception",
+          "Rough and polished specimens"
+        ],
+        "fieldnote": "A cut and polished surface admits light differently from a rough skin. Follow a single inclusion while shifting your viewpoint; if the bright patch moves across the surface but the inclusion stays put, you have distinguished reflection from material inside the resin."
       },
       "zh": {
         "title": "琥珀世界博物馆",
@@ -429,7 +651,18 @@
             "隔着展柜换几个角度看灯光穿过样本的变化，不用触摸。"
           ]
         ],
-        "timing": "25–40 分钟可比较原料、内含物和成品；如观看工艺演示需要更长时间。"
+        "timing": "25–40 分钟可比较原料、内含物和成品；如观看工艺演示需要更长时间。",
+        "type": "琥珀收藏及工艺展馆",
+        "hours": "确认圣多明各馆的展览时间。馆方在拉罗马纳另有场馆，订行程时留意城市。",
+        "fee": "进入销售区前先问展览门票。珠宝商品和工艺服务另行计价。",
+        "photography": "先用博物馆所在街角做定位照。看标本时沿展柜缓缓换角度，用柜内光线把内含物与闪光反射区分开。",
+        "lodging": "住梅里尼奥街北段适合安排博物馆上午行程。从大教堂出发，则应预留沿殖民城街区北行的时间。",
+        "stops": [
+          "雷斯陶拉西翁街角",
+          "博物馆接待处",
+          "原料与抛光标本"
+        ],
+        "fieldnote": "打磨后的表面与粗糙外皮透光情况不同。选一个内含物，缓慢移动观察角度：如果亮斑跟着视角滑动，而内含物的位置没变，就能区分表面反光和真正封存在树脂中的东西。"
       }
     }
   },
@@ -457,7 +690,18 @@
             "El relieve en forma de cuerda enmarca el acceso de piedra."
           ]
         ],
-        "timing": "40–65 minutos para comparar el portal y recorrer la exposición arqueológica sin perder el hilo de las vitrinas."
+        "timing": "40–65 minutos para comparar el portal y recorrer la exposición arqueológica sin perder el hilo de las vitrinas.",
+        "type": "Centro arqueológico taíno",
+        "hours": "El centro abre de martes a domingo de 09:30 a 18:30; la boletería cierra a las 18:00. Cierra los lunes.",
+        "fee": "La tarifa publicada es RD$200 para adultos y RD$100 para menores de 12 años. Mayores de 65 entran gratis.",
+        "photography": "Fotografía el portal acordonado desde la acera opuesta. Arriba busca el área de réplicas manipulables; se permiten fotos sin flash y los originales permanecen en vitrinas.",
+        "lodging": "Desde la plaza de España se pueden unir el portal y el paseo fluvial; en Isabel la Católica resulta fácil llegar a pie a la apertura.",
+        "stops": [
+          "Plaza de España",
+          "Portal del cordón",
+          "Exposición taína"
+        ],
+        "fieldnote": "El cordón tallado pertenece al lenguaje de la casa colonial. Arriba, las piezas arqueológicas cuentan una historia insular anterior. Comparar un original con una réplica manipulable permite distinguir lo que protege la vitrina de lo que se aprende al palpar la forma."
       },
       "en": {
         "title": "Casa del Cordón Taíno Cultural Centre",
@@ -474,7 +718,18 @@
             "A carved rope-like relief follows the outline of the stone doorway."
           ]
         ],
-        "timing": "40–65 minutes to compare the portal and follow the sequence of archaeological displays."
+        "timing": "40–65 minutes to compare the portal and follow the sequence of archaeological displays.",
+        "type": "Taíno archaeology centre",
+        "hours": "The centre lists Tuesday–Sunday, 09:30–18:30; its ticket office closes at 18:00. Closed Mondays.",
+        "fee": "The published tariff is RD$200 for adults and RD$100 for children under 12. Visitors over 65 enter free.",
+        "photography": "Photograph the corded portal from the opposite pavement. Upstairs look for the replica handling area; photography without flash is permitted, while original objects remain in their cases.",
+        "lodging": "Stay near Plaza de España to combine the portal with the river approach, or on Isabel la Católica to reach the morning opening on foot.",
+        "stops": [
+          "Plaza de España",
+          "Corded doorway",
+          "Taíno exhibition"
+        ],
+        "fieldnote": "The cord in stone belongs to the language of a colonial residence. Upstairs, archaeological objects tell a much older island story. Comparing an original object with a replica offered for handling makes clear what a display case protects and what the hands can learn about shape."
       },
       "zh": {
         "title": "绳饰之家泰诺文化中心",
@@ -491,9 +746,21 @@
             "门洞边缘有像粗绳一样的石雕浮饰。"
           ]
         ],
-        "timing": "40–65 分钟可对照门廊并按顺序看完一轮考古展陈。"
+        "timing": "40–65 分钟可对照门廊并按顺序看完一轮考古展陈。",
+        "type": "泰诺考古文化中心",
+        "hours": "周二至周日09:30–18:30，售票截止18:00，周一闭馆。",
+        "fee": "中心公布成人票200多米尼加比索，12岁以下儿童100比索，65岁以上免费。",
+        "photography": "从对面人行道拍下石刻绳饰门框。楼上有可触摸的复制品专区，原件仍在展柜中；馆方允许不用闪光灯拍照。",
+        "lodging": "住西班牙广场附近便于把门户外观与河岸步行结合。住伊莎贝尔街则可赶上早场开放。",
+        "stops": [
+          "西班牙广场",
+          "石绳纹门框",
+          "泰诺文化展厅"
+        ],
+        "fieldnote": "石刻绳纹是殖民时期住宅的建筑语言。上楼后，考古器物讲的是早于这座房屋的岛屿历史。对照柜中原件与允许触摸的复制品，可分别用眼睛和手来认识器形，也能理解原件为何需要保护。"
       }
-    }
+    },
+    "visitorSource": "https://www.casadelcordon.com/preguntas-frecuentes"
   },
   "convento-dominicos": {
     "name": "Iglesia y Convento de los Dominicos",
@@ -519,7 +786,18 @@
             "La relación entre plaza, portal y volumen del templo se aprecia bien desde el exterior."
           ]
         ],
-        "timing": "20–35 minutos para observar la fachada desde el parque y hacer una visita breve al templo cuando esté abierto."
+        "timing": "20–35 minutos para observar la fachada desde el parque y hacer una visita breve al templo cuando esté abierto.",
+        "type": "Iglesia dominica y antiguo centro de enseñanza",
+        "hours": "El exterior se observa desde el parque Duarte. La entrada depende del culto y no abre las zonas privadas del convento.",
+        "fee": "Consulta en la iglesia si hay visita guiada. Para cruzar el parque público no se necesita entrada del templo.",
+        "photography": "Desde el parque incluye la iglesia y los cuerpos anexos en una vista. En la portada observa la transición hacia la nave dejando paso a los fieles.",
+        "lodging": "Cerca del parque Duarte se llega antes de los grupos. Desde el parque Colón puedes incluir la catedral al volver.",
+        "stops": [
+          "Parque Duarte",
+          "Portada de la iglesia",
+          "Nave abierta o regreso por la plaza"
+        ],
+        "fieldnote": "El reconocimiento de la escuela conventual como Universidad de Santo Tomás de Aquino en 1538 dio al conjunto una función educativa que desbordaba la iglesia. Desde la plaza recorre con la mirada los cuerpos laterales antes de orientarte hacia la portada."
       },
       "en": {
         "title": "Dominican Church and Convent",
@@ -536,7 +814,18 @@
             "The square offers a clear view of how the portal and church volume fit into the block."
           ]
         ],
-        "timing": "20–35 minutes for the facade from the park and a short church visit if open."
+        "timing": "20–35 minutes for the facade from the park and a short church visit if open.",
+        "type": "Dominican church and former teaching complex",
+        "hours": "View the exterior from Parque Duarte. Entry to the church depends on worship and does not give access to private convent spaces.",
+        "fee": "Ask at the church about guided access. A walk across the public square needs no church ticket.",
+        "photography": "From the park include church and adjoining buildings in one frame. At the portal look for the transition from the square to the nave; leave a clear route for worshippers.",
+        "lodging": "Stay near Parque Duarte for a quiet approach before daytime tours. A base near Parque Colón adds the cathedral on the walk back.",
+        "stops": [
+          "Parque Duarte",
+          "Church portal",
+          "Public nave or return across the square"
+        ],
+        "fieldnote": "Recognition of the convent school as the University of Santo Tomás de Aquino in 1538 gave the complex an educational role far beyond its church. From the square, follow the buildings sideways before turning to the main door: the institution occupied more than the worship space."
       },
       "zh": {
         "title": "多明我会教堂与修道院",
@@ -553,7 +842,18 @@
             "留在广场可清楚看到门廊、教堂体量与整条街的关系。"
           ]
         ],
-        "timing": "20–35 分钟可从公园观察立面，开放时也可短暂进入教堂。"
+        "timing": "20–35 分钟可从公园观察立面，开放时也可短暂进入教堂。",
+        "type": "多明我会教堂与旧教学建筑群",
+        "hours": "在杜阿尔特公园可看外观。教堂入场需配合礼拜，私人修院区域不随教堂一并开放。",
+        "fee": "讲解安排请向教堂询问。在公共广场观察建筑无需购买教堂门票。",
+        "photography": "先从公园将教堂和相邻建筑收入同一画面，再从门户边观察广场与中殿之间的变化，给信众留出通道。",
+        "lodging": "住杜阿尔特公园附近方便在日间团客抵达前走访。住哥伦布公园附近可在返程时经过大教堂。",
+        "stops": [
+          "杜阿尔特公园",
+          "教堂门廊",
+          "开放中殿或返回广场"
+        ],
+        "fieldnote": "修院学校在1538年获认可为圣托马斯·阿奎那大学，使这里的职能超出了宗教礼拜。从广场先沿横向观察相邻建筑体，再看主要入口，就能理解为什么教学机构不可能只占一间教堂。"
       }
     }
   },
@@ -581,7 +881,18 @@
             "Una bóveda con nervaduras en forma de concha distingue ese extremo del templo."
           ]
         ],
-        "timing": "15–30 minutos para mirar los contrafuertes y la bóveda. Si sólo ves el exterior, usa la estimación corta."
+        "timing": "15–30 minutos para mirar los contrafuertes y la bóveda. Si sólo ves el exterior, usa la estimación corta.",
+        "type": "Iglesia parroquial y convento histórico",
+        "hours": "Usa el acceso parroquial fuera de los oficios. Si la nave está cerrada, desde Las Mercedes todavía se ve el ritmo de los contrafuertes.",
+        "fee": "La acera pública es de libre acceso. Pregunta en la parroquia por las capillas o las visitas organizadas.",
+        "photography": "Desde José Reyes encuadra la sucesión de contrafuertes. Desde el fondo de la nave abierta compara sus intervalos con las capillas laterales.",
+        "lodging": "Al oeste del parque Colón se llega por Las Mercedes. Desde el parque Independencia se puede entrar por las calles al norte de El Conde.",
+        "stops": [
+          "Las Mercedes con José Reyes",
+          "Lateral con contrafuertes",
+          "Fondo de la nave"
+        ],
+        "fieldnote": "La iglesia se terminó en 1555, antes de los daños de 1586. Dentro sigue la secuencia de capillas hacia el ábside poligonal. Fuera, los apoyos salientes marcan intervalos parecidos en el muro de la calle."
       },
       "en": {
         "title": "Our Lady of Mercy Church",
@@ -598,7 +909,18 @@
             "Look up for the shell-like ribbed vault over this part of the church."
           ]
         ],
-        "timing": "15–30 minutes to see the buttresses and vault. Use the short estimate for an exterior-only stop."
+        "timing": "15–30 minutes to see the buttresses and vault. Use the short estimate for an exterior-only stop.",
+        "type": "Parish church and historic convent",
+        "hours": "Use the parish entrance outside services. If the nave is closed, the rhythm of its outer buttresses can still be read from Las Mercedes.",
+        "fee": "No ticket is needed for the public pavement. Ask parish staff about access to chapels or organised visits.",
+        "photography": "At José Reyes frame successive buttresses along the street. From the rear of the open nave watch how those intervals correspond to the side chapels.",
+        "lodging": "Staying west of Parque Colón suits a morning walk along Las Mercedes. From Parque Independencia approach through the streets north of El Conde.",
+        "stops": [
+          "Las Mercedes and José Reyes",
+          "Buttressed exterior",
+          "Rear of the nave"
+        ],
+        "fieldnote": "Builders completed the church in 1555, before the damage of 1586. Inside, follow the chapel openings toward the polygonal apse. Outside, the projecting supports mark much the same intervals on the street wall."
       },
       "zh": {
         "title": "仁慈圣母教堂",
@@ -615,7 +937,18 @@
             "注意呈贝壳形展开的带肋拱顶。"
           ]
         ],
-        "timing": "15–30 分钟可对照扶壁与拱顶，只看外观时按较短时段安排。"
+        "timing": "15–30 分钟可对照扶壁与拱顶，只看外观时按较短时段安排。",
+        "type": "堂区教堂及历史修院",
+        "hours": "避开礼拜，从堂区入口询问。若中殿未开放，仍能沿梅赛德斯街观察扶壁的节奏。",
+        "fee": "公共人行道免费通行。侧堂是否开放、团体如何参观应向堂区工作人员确认。",
+        "photography": "从何塞·雷耶斯街转角把连续扶壁拍入画面，再从开放中殿后部观察外墙扶壁之间的间隔怎样对应侧堂。",
+        "lodging": "住哥伦布公园以西可沿梅赛德斯街步行抵达；从独立公园出发，则可走孔德街以北的街区。",
+        "stops": [
+          "梅赛德斯街与雷耶斯街口",
+          "外侧扶壁",
+          "中殿后部"
+        ],
+        "fieldnote": "教堂于1555年完工，早于1586年的严重破坏。在堂内可沿一连串侧堂望向多边形后殿。在街边抬头再看，会发现突出的支撑墙也大致沿着同样的间距排列。"
       }
     }
   },
@@ -643,7 +976,18 @@
             "Mira el remate lateral de la fachada, donde la espadaña las sostiene."
           ]
         ],
-        "timing": "15–25 minutos para observar arcos y espadaña desde Padre Billini. La participación en misa requiere su propio tiempo."
+        "timing": "15–25 minutos para observar arcos y espadaña desde Padre Billini. La participación en misa requiere su propio tiempo.",
+        "type": "Iglesia conventual",
+        "hours": "Cuando se admite público se entra por el portal central. Respeta los oficios y observa la piedra desde la acera si está cerrada.",
+        "fee": "La vista desde la calle es libre. Pregunta en el templo antes de contratar un recorrido o entrar en dependencias anexas.",
+        "photography": "La vista frontal muestra los tres arcos. Desde Padre Billini toma otra en diagonal para separar la espadaña de la fachada de piedra.",
+        "lodging": "Desde Padre Billini varias iglesias conventuales quedan en un paseo. Desde la catedral el camino por las calles comerciales antiguas es algo más largo.",
+        "stops": [
+          "Esquina de Padre Billini",
+          "Fachada de tres arcos",
+          "Espadaña y parque Duarte"
+        ],
+        "fieldnote": "Lee la fachada en dos pasos. Primero cuenta los tres arcos como figuras de piedra; después cuenta solo el que permite entrar. La espadaña sobresale de un frente sobrio y anuncia desde la calle la función religiosa del edificio."
       },
       "en": {
         "title": "Regina Angelorum Church",
@@ -660,7 +1004,18 @@
             "Look to the side of the facade for the raised bell gable."
           ]
         ],
-        "timing": "15–25 minutes to study the arches and bell gable from Padre Billini. Allow separate time for attending a service."
+        "timing": "15–25 minutes to study the arches and bell gable from Padre Billini. Allow separate time for attending a service.",
+        "type": "Convent church",
+        "hours": "The central doorway is the public approach when the church admits visitors. Give services priority and inspect the stonework from the pavement if closed.",
+        "fee": "No charge applies to the street view. Ask the church before joining a paid tour or entering adjoining rooms.",
+        "photography": "A frontal view shows the three arches. Take a second view at an angle from Padre Billini to separate the bell gable from the stone frontage.",
+        "lodging": "Rooms near Padre Billini put several convent churches on one walk. Stay near the cathedral for a longer approach through the old commercial streets.",
+        "stops": [
+          "Padre Billini corner",
+          "Three-arched frontage",
+          "Bell gable and Parque Duarte"
+        ],
+        "fieldnote": "The broken rhythm of openings is easiest to read in two passes. First count all three arches as shapes in stone. Then count only the one that leads inside. The bell gable rises above this otherwise restrained frontage and identifies the building’s religious use from the street."
       },
       "zh": {
         "title": "天使之后修院教堂",
@@ -677,7 +1032,18 @@
             "看立面侧方高出屋顶的钟墙。"
           ]
         ],
-        "timing": "15–25 分钟可从比利尼街观察拱门与钟墙，如参加礼拜需另计时间。"
+        "timing": "15–25 分钟可从比利尼街观察拱门与钟墙，如参加礼拜需另计时间。",
+        "type": "女修院教堂",
+        "hours": "开放时从中央门口进入。遇礼拜先避让，闭门时可在人行道观察石刻。",
+        "fee": "在街边看外观免费。参加收费带队参观或进入附属房间前，应先向教堂确认。",
+        "photography": "正对立面可同时拍出三道拱门。从比利尼街斜向再拍一张，让侧面的钟墙从石立面的轮廓中分离出来。",
+        "lodging": "住比利尼街方便步行串联数座修院教堂。住大教堂附近可沿老商业街慢慢走来，路程稍长。",
+        "stops": [
+          "比利尼街转角",
+          "三拱石立面",
+          "钟墙与杜阿尔特公园"
+        ],
+        "fieldnote": "可以用两种方式读懂立面。先把三座半圆拱都当成石构图形，再只数真正能够通行的一道。钟墙高出朴素的正面轮廓，即使站在街上看不到室内，也能据此辨认宗教建筑的用途。"
       }
     }
   },
@@ -705,7 +1071,18 @@
             "Desde la plazuela se ven simultáneamente sus alturas y sus distintos remates."
           ]
         ],
-        "timing": "20–35 minutos para rodear la plazuela y visitar la nave cuando esté abierta; respeta las celebraciones militares y parroquiales."
+        "timing": "20–35 minutos para rodear la plazuela y visitar la nave cuando esté abierta; respeta las celebraciones militares y parroquiales.",
+        "type": "Catedral castrense e iglesia parroquial",
+        "hours": "Tienen prioridad las celebraciones parroquiales y militares. Pregunta en el acceso de la plazoleta antes de entrar en la nave.",
+        "fee": "La plazoleta es un mirador público. Confirma cualquier visita concertada con la parroquia en vez de dar por incluido el interior.",
+        "photography": "Desde la plazoleta encuadra juntas las dos torres desiguales. Acércate al muro para comparar ladrillo y piedra junto a los arcos ciegos.",
+        "lodging": "El norte de Isabel la Católica facilita visitar la iglesia y la Casa Duarte. La plaza de España permite cerrar el circuito junto al río.",
+        "stops": [
+          "Casa Duarte",
+          "Plazoleta de Santa Bárbara",
+          "Torres y acceso central"
+        ],
+        "fieldnote": "El antiguo barrio de canteros suministraba material para las construcciones coloniales. Mira la iglesia a dos escalas: de lejos dominan las torres desiguales y, de cerca, los arcos de ladrillo interrumpen los paños de piedra."
       },
       "en": {
         "title": "Santa Bárbara Military Cathedral",
@@ -722,7 +1099,18 @@
             "From the small square you can see their differing heights and upper sections together."
           ]
         ],
-        "timing": "20–35 minutes for the square and an open nave. Leave space for military and parish services."
+        "timing": "20–35 minutes for the square and an open nave. Leave space for military and parish services.",
+        "type": "Military cathedral and parish church",
+        "hours": "Parish and military ceremonies take precedence. Ask at the square entrance before approaching the nave.",
+        "fee": "The plaza is a public viewing point. Confirm any organised visit directly with the parish rather than assuming a tour includes entry.",
+        "photography": "Take a broad view from the plaza where the two uneven towers sit side by side. Nearer the wall compare the brick and stone around the blind arches.",
+        "lodging": "Choose the northern end of Isabel la Católica to combine the church and Duarte House. Plaza de España is a convenient return point by the river.",
+        "stops": [
+          "Duarte House",
+          "Santa Bárbara square",
+          "Towers and central entrance"
+        ],
+        "fieldnote": "The old stoneworkers’ neighbourhood supplied material for colonial building. Look at the church at two scales: from afar the unequal towers dominate; close up, brick arches interrupt broad stone surfaces. These contrasts are more revealing than treating the frontage as a single uniform wall."
       },
       "zh": {
         "title": "圣巴巴拉军中主教座堂",
@@ -739,7 +1127,18 @@
             "站在前方小广场，两塔的高度和顶部轮廓可同时入眼。"
           ]
         ],
-        "timing": "20–35 分钟可逛小广场并在开放时参观中殿，需避开军中及堂区仪式。"
+        "timing": "20–35 分钟可逛小广场并在开放时参观中殿，需避开军中及堂区仪式。",
+        "type": "军中主教座堂兼堂区教堂",
+        "hours": "堂区及军方礼仪优先。先在广场入口询问，再靠近中殿。",
+        "fee": "小广场是公共观景点。如果通过导游参观，仍需同堂区核实是否允许入内。",
+        "photography": "在小广场向后退，把高低不同的两座塔并排拍下；走近外墙，在盲拱边比较砖与石的不同纹理。",
+        "lodging": "住伊莎贝尔街北端方便与杜阿尔特故居搭配。住西班牙广场则可把奥萨马河畔作为回程终点。",
+        "stops": [
+          "杜阿尔特故居",
+          "圣巴巴拉小广场",
+          "双塔与中央入口"
+        ],
+        "fieldnote": "原来的石匠街区曾为殖民城提供建材。这里宜分两个距离观察：远处最突出的轮廓是高低不同的双塔，近处则能看出砖拱怎样打断大块石墙。前后对照，比匆匆拍一张正立面更能读懂教堂的材料与层次。"
       }
     }
   },
@@ -767,7 +1166,18 @@
             "La calle El Conde conduce directamente al frente del arco desde la ciudad colonial."
           ]
         ],
-        "timing": "15–30 minutos para apreciar ambas caras de la puerta. Añade tiempo si continúas al mausoleo dentro del parque."
+        "timing": "15–30 minutos para apreciar ambas caras de la puerta. Añade tiempo si continúas al mausoleo dentro del parque.",
+        "type": "Puerta urbana y memoria de la independencia",
+        "hours": "Desde El Conde se ve el acceso. El paso bajo el arco depende del horario del parque Independencia y de sus ceremonias.",
+        "fee": "La vista desde la calle peatonal es libre. Pregunta a la guardia por el interior antes de pagar a quien ofrezca una visita.",
+        "photography": "Mira al oeste por El Conde para encuadrar el arco al final de la calle. Del lado del parque, vuelve la vista para mostrar el grosor del paso defensivo.",
+        "lodging": "El extremo oeste de El Conde queda cerca de la puerta. Desde el parque Colón toda la calle peatonal sirve de camino de llegada.",
+        "stops": [
+          "Extremo oeste de El Conde",
+          "Puerta de Palo Hincado",
+          "Parque Independencia"
+        ],
+        "fieldnote": "La puerta se conoció también como baluarte de San Genaro antes de quedar vinculada al conde de Peñalva. Observa los macizos junto al arco para distinguir la defensa de la ciudad amurallada de la posterior conmemoración de la independencia."
       },
       "en": {
         "title": "Puerta del Conde independence gate",
@@ -784,7 +1194,18 @@
             "El Conde leads directly to the front of the arch from the colonial city."
           ]
         ],
-        "timing": "15–30 minutes to view both sides of the gate. Add time for the mausoleum inside the park."
+        "timing": "15–30 minutes to view both sides of the gate. Add time for the mausoleum inside the park.",
+        "type": "City gate and independence memorial",
+        "hours": "The El Conde approach remains visible from the street. Passage through the gate follows Independence Park access, which may change for ceremonies.",
+        "fee": "View the gate from the public pedestrian street. Ask the guard about entry beyond the arch before paying anyone offering a tour.",
+        "photography": "Look west along El Conde to frame the arch as the end of the street. From the park side turn back to include the depth of the defensive opening.",
+        "lodging": "Stay near the west end of El Conde for a short walk to the gate. Near Parque Colón the entire pedestrian street becomes the approach.",
+        "stops": [
+          "West end of El Conde",
+          "Gate on Palo Hincado",
+          "Independence Park"
+        ],
+        "fieldnote": "The gate was also known as the Bastion of San Genaro before its association with the Count of Peñalva. Looking at the massive masonry beside the arch helps separate two chapters: the walled city’s defence and the later commemoration of independence."
       },
       "zh": {
         "title": "伯爵门",
@@ -801,7 +1222,18 @@
             "伯爵步行街从殖民老城直接通向拱门正面。"
           ]
         ],
-        "timing": "15–30 分钟可看拱门两面；如继续走访园内陵寝，请另留时间。"
+        "timing": "15–30 分钟可看拱门两面；如继续走访园内陵寝，请另留时间。",
+        "type": "历史城门与独立纪念地",
+        "hours": "从孔德步行街可看到入口。拱门内是否通行依独立公园开放情况而定，仪式时可能调整。",
+        "fee": "从公共步行街看城门免费。如有人提供付费导览，先向卫兵确认拱门以里的通行安排。",
+        "photography": "从孔德街向西，让拱门落在街道尽头。进到公园一侧后回头侧拍，才能看清防御墙内门道的厚度。",
+        "lodging": "住孔德街西段可很快到达城门。住哥伦布公园附近则可把整段步行街当作到达路线。",
+        "stops": [
+          "孔德街西端",
+          "帕洛因卡多街城门",
+          "独立公园"
+        ],
+        "fieldnote": "这段工事旧称圣赫纳罗堡垒，后来才与佩尼亚尔瓦伯爵的名字联系起来。观察拱门旁厚重的砌体，可以区别两个历史阶段：最初的城防设施，以及后来围绕独立事件形成的纪念空间。"
       }
     }
   },
@@ -829,7 +1261,18 @@
             "Las muestras temporales y los cambios de montaje alteran la selección visible."
           ]
         ],
-        "timing": "45–80 minutos para una selección de salas. Una exposición temporal extensa justifica quedarse más."
+        "timing": "45–80 minutos para una selección de salas. Una exposición temporal extensa justifica quedarse más.",
+        "type": "Museo de arte moderno y contemporáneo",
+        "hours": "Consulta el programa del MAM. Una exposición temporal puede tener una inauguración u horario de cierre distinto de otros museos de la plaza.",
+        "fee": "Pregunta en recepción por la entrada a la muestra del momento. El teatro y los demás museos de la plaza tienen sus propias entradas.",
+        "photography": "Desde la plaza compara el volumen del museo con la escultura exenta. Dentro elige una vista permitida que deje espacio alrededor de una obra grande.",
+        "lodging": "Gazcue conviene para los museos de la plaza de la Cultura. Desde la Ciudad Colonial reserva un trayecto aparte antes de entrar.",
+        "stops": [
+          "Entrada de la plaza de la Cultura",
+          "Recepción de exposiciones",
+          "Explanada del museo"
+        ],
+        "fieldnote": "El museo reúne arte dominicano e internacional. Compara dos piezas según la distancia de observación: una escultura puede pedir espacio para rodearla, mientras que una pintura pequeña invita a acercarse y alejarse."
       },
       "en": {
         "title": "Museum of Modern Art",
@@ -846,7 +1289,18 @@
             "Temporary exhibitions and changes of display alter what is visible."
           ]
         ],
-        "timing": "45–80 minutes for selected galleries. A substantial temporary exhibition warrants a longer stay."
+        "timing": "45–80 minutes for selected galleries. A substantial temporary exhibition warrants a longer stay.",
+        "type": "Museum of modern and contemporary art",
+        "hours": "Check the MAM exhibition programme. A temporary exhibition may observe a different preview or closing schedule from other museums on the plaza.",
+        "fee": "Ask at the MAM reception about the current exhibition’s admission. A ticket for the theatre or another plaza museum is separate.",
+        "photography": "From the plaza compare the building’s mass with freestanding sculpture. Inside choose a permitted gallery view that preserves the space around a large work.",
+        "lodging": "Gazcue is convenient for the museums around Plaza de la Cultura. From the colonial centre set aside a separate journey before the gallery visit.",
+        "stops": [
+          "Plaza de la Cultura entrance",
+          "Exhibition desk",
+          "Museum forecourt"
+        ],
+        "fieldnote": "The museum brings Dominican and international works into the same institution. Compare two works by the scale of their intended viewing distance: a sculpture may need room to walk around it, while a small painting asks you to approach and then step back."
       },
       "zh": {
         "title": "现代艺术博物馆",
@@ -863,7 +1317,18 @@
             "临展和换展会改变当天能看到的作品。"
           ]
         ],
-        "timing": "45–80 分钟可参观选定展厅，遇到大型特别展览可延长停留。"
+        "timing": "45–80 分钟可参观选定展厅，遇到大型特别展览可延长停留。",
+        "type": "现代与当代艺术博物馆",
+        "hours": "先看现代艺术馆的展讯。临展的开幕活动或闭展时间可能与文化广场其他场馆不同。",
+        "fee": "在本馆接待处查询当期展览门票。广场的国家剧院与其他博物馆分别售票。",
+        "photography": "在广场比较博物馆体量和独立雕塑的尺度。室内经许可后可把大型作品及其周围留白一并入镜。",
+        "lodging": "加斯奎区便于串联文化广场各馆。从殖民城出发请为入馆前的交通单独留时间。",
+        "stops": [
+          "文化广场入口",
+          "展览接待处",
+          "博物馆前庭"
+        ],
+        "fieldnote": "馆藏将多米尼加与国际艺术置于同一机构内。可以挑两件不同尺度的作品比较观看距离：雕塑可能需要绕着走才能看到轮廓变化，小幅绘画则适合先走近看细部，再退后看构图。"
       }
     }
   },
@@ -891,7 +1356,18 @@
             "No presupongas acceso a las áreas de trabajo; pregunta en recepción por las zonas públicas del día."
           ]
         ],
-        "timing": "15–30 minutos para apreciar la fachada y localizar la sala. Añade la duración real de tu espectáculo."
+        "timing": "15–30 minutos para apreciar la fachada y localizar la sala. Añade la duración real de tu espectáculo.",
+        "type": "Palacio de las artes escénicas",
+        "hours": "Comprueba sala y hora de comienzo en la cartelera. Ver el edificio desde la explanada y asistir a una función requieren horarios distintos.",
+        "fee": "Compra la localidad de la función a su vendedor anunciado. La entrada no autoriza a visitar ensayos ni aulas.",
+        "photography": "Desde la explanada mira de frente las columnas centrales. Muévete a un lado para mostrar la profundidad del pórtico sin bloquear los accesos.",
+        "lodging": "Gazcue queda cerca para funciones nocturnas. Acuerda si el vehículo de regreso te recogerá en Independencia o Máximo Gómez tras la función.",
+        "stops": [
+          "Cruce de Independencia",
+          "Columnata central",
+          "Sala indicada en la entrada"
+        ],
+        "fieldnote": "El palacio reúne formación y representación. Un aula, una sala de ensayo y un auditorio tienen ritmos distintos. Al comparar la cartelera con los accesos se entiende por qué un edificio activo no tiene todas sus puertas abiertas al público."
       },
       "en": {
         "title": "Palace of Fine Arts",
@@ -908,7 +1384,18 @@
             "Ask at reception about public areas; working studios are not automatically open to visitors."
           ]
         ],
-        "timing": "15–30 minutes to see the facade and locate the auditorium. Add the actual duration of your performance."
+        "timing": "15–30 minutes to see the facade and locate the auditorium. Add the actual duration of your performance.",
+        "type": "Palace of Fine Arts",
+        "hours": "Read the programme for the named hall and curtain time. The forecourt view and an evening performance do not require the same arrival arrangements.",
+        "fee": "Buy for the specific performance through its listed seller. A seat ticket does not open rehearsal or teaching spaces.",
+        "photography": "From the forecourt face the central columns straight on. Move to one side to show the depth of the portico, keeping hall entrances clear.",
+        "lodging": "Gazcue gives a short approach for evening events. Ask where your return ride should meet you on Independencia or Máximo Gómez after the performance.",
+        "stops": [
+          "Independencia crossing",
+          "Central colonnade",
+          "Named performance hall"
+        ],
+        "fieldnote": "The palace combines training and performance under one roof. A rehearsal room, a classroom and an auditorium are used to different rhythms. Comparing the public programme with the entrance signs explains why a busy building does not mean every door is open to spectators."
       },
       "zh": {
         "title": "美术宫",
@@ -925,7 +1412,18 @@
             "工作空间不一定开放，请先向接待处查询当天的公共区域。"
           ]
         ],
-        "timing": "15–30 分钟可看立面并找好剧场入口，另加所选演出的实际时长。"
+        "timing": "15–30 分钟可看立面并找好剧场入口，另加所选演出的实际时长。",
+        "type": "表演艺术宫",
+        "hours": "节目单上确认演厅和开演时间。在前庭看建筑与晚上进场看演出，需要分别规划抵达时刻。",
+        "fee": "请经当场演出公布的渠道购买指定场次。演出票不包含排练或教学场所的参观。",
+        "photography": "从前庭正面拍主柱廊，再移到一侧，让照片显示柱廊的实际进深，避开各厅入口。",
+        "lodging": "住加斯奎区看夜场较方便。散场较晚时，可预先约定在独立大道还是戈麦斯大道上车。",
+        "stops": [
+          "独立大道过街点",
+          "中央柱廊",
+          "票上指定的演厅"
+        ],
+        "fieldnote": "艺术宫同时服务于教学和演出。教室、排练厅和观众厅按照不同的节奏使用。将门口标识与节目单对照，就能理解为什么楼内即使十分繁忙，也并非每一道门都向观众开放。"
       }
     }
   },
@@ -953,7 +1451,18 @@
             "Hay escalones y desniveles pronunciados; consulta en la entrada qué miradores son alcanzables para tu grupo."
           ]
         ],
-        "timing": "50–90 minutos para bajar y volver a subir con pausas. El recorrido y los posibles cruces dependen de los tramos abiertos."
+        "timing": "50–90 minutos para bajar y volver a subir con pausas. El recorrido y los posibles cruces dependen de los tramos abiertos.",
+        "type": "Sistema de cuevas y lagos de agua dulce",
+        "hours": "Pregunta en el acceso qué escaleras y lagos están abiertos. Deja luz para el ascenso antes de decidir si haces el cruce opcional.",
+        "fee": "Paga en la boletería del área protegida. Consulta por separado si funciona el cruce opcional en barca y cuál es su precio.",
+        "photography": "Desde un descanso señalizado encuadra el reflejo de la abertura superior. En el siguiente lago compara el color detrás de la barrera sin pisar rocas mojadas.",
+        "lodging": "Desde Santo Domingo Este el trayecto a la cueva es más corto. Desde la Ciudad Colonial cruza el Ozama en vehículo e inicia la caminata en la puerta del parque.",
+        "stops": [
+          "Entrada del Mirador del Este",
+          "Descansos entre lagos",
+          "Subida de regreso"
+        ],
+        "fieldnote": "Los tres lagos interiores y el lago abierto no reciben la misma luz. Compara el color cerca de una abertura con el del agua en sombra antes de interpretar el tono como profundidad. El recorrido exige remontar el desnivel inicial."
       },
       "en": {
         "title": "Los Tres Ojos Natural Monument",
@@ -970,7 +1479,18 @@
             "There are steep changes of level. Ask at the entrance which viewpoints your group can reach."
           ]
         ],
-        "timing": "50–90 minutes for the descent and climb back with pauses. Available routes and crossings depend on open sections."
+        "timing": "50–90 minutes for the descent and climb back with pauses. Available routes and crossings depend on open sections.",
+        "type": "Limestone cave and freshwater lakes",
+        "hours": "Ask the entrance desk which stairs and lake sections are open. Allow daylight for the return climb before considering the optional crossing.",
+        "fee": "Pay the protected-area entrance at the ticket point. Ask separately whether an optional boat crossing is running and what it costs.",
+        "photography": "From a marked landing frame the overhead opening reflected on the water. At the next lake compare its colour from behind the barrier without moving onto wet rocks.",
+        "lodging": "A base in Santo Domingo Este reduces the trip to the cave. From Ciudad Colonial plan a road transfer across the Ozama, then begin the walk at the park gate.",
+        "stops": [
+          "Mirador del Este entrance",
+          "Lake stair landings",
+          "Return climb to the gate"
+        ],
+        "fieldnote": "The three enclosed lakes and the open-air water do not receive the same daylight. Compare the colour near an overhead opening with water in deeper shade before judging depth by colour alone. The circuit includes an ascent as well as the initial descent."
       },
       "zh": {
         "title": "三眼洞自然纪念地",
@@ -987,7 +1507,18 @@
             "沿途有明显高差和陡阶，入场时可先问适合同行者的观景点。"
           ]
         ],
-        "timing": "50–90 分钟可安排下行、停步观湖和返回楼梯，开放段与渡行安排会影响时长。"
+        "timing": "50–90 分钟可安排下行、停步观湖和返回楼梯，开放段与渡行安排会影响时长。",
+        "type": "石灰岩洞穴与淡水湖",
+        "hours": "在入口问清当天开放的阶梯和湖区。先为返程爬楼梯留出天光，再决定是否参加另行安排的渡行。",
+        "fee": "在保护区售票处买入场票。可选的短船程是否运营及其价格应另问。",
+        "photography": "站在有标识的阶梯平台，把顶部洞口倒影纳入湖面。下一处从护栏内比较湖水颜色，不下到湿滑岩面。",
+        "lodging": "住东圣多明各前往洞穴较近。住殖民城应先乘车过奥萨马河，到公园入口后才开始步行。",
+        "stops": [
+          "东观景公园入口",
+          "湖区阶梯平台",
+          "原路爬回出口"
+        ],
+        "fieldnote": "三处内湖与露天水域接收的日光不同。先比较天窗下和阴影内的水色，再判断哪些变化来自光线，别只凭颜色猜水深。路线开始是下坡，离开前还须爬回同样的高度。"
       }
     }
   },
@@ -1015,7 +1546,18 @@
             "No les des comida ni cruces las separaciones de los recintos."
           ]
         ],
-        "timing": "75–120 minutos para una selección de recintos según el mapa del día. Un circuito completo necesita más tiempo."
+        "timing": "75–120 minutos para una selección de recintos según el mapa del día. Un circuito completo necesita más tiempo.",
+        "type": "Parque zoológico nacional",
+        "hours": "ZOODOM publica martes a domingo, 09:00–17:00. Llega antes del cierre de boletería a las 15:30.",
+        "fee": "Consulta la tarifa vigente de cada edad en el acceso principal. Antes de subir al transporte interno pregunta qué incluye la entrada.",
+        "photography": "Fotografía primero el mapa de distribución para recordar el hábitat de la especie. Desde el mirador señalizado usa el paisaje del recinto de fondo sin cruzar la barrera.",
+        "lodging": "Arroyo Hondo acorta la llegada. Desde la Ciudad Colonial organiza el traslado con margen para llegar antes de las 15:30.",
+        "stops": [
+          "Acceso de Arroyo Hondo",
+          "Recintos de fauna insular",
+          "Camino señalado de regreso"
+        ],
+        "fieldnote": "Busca la silueta de la isla en un mapa de distribución en vez de fiarte del nombre común. En los reptiles compara una especie de La Española con otra procedente de otro territorio; así el paseo explica qué fauna sostiene un hábitat insular."
       },
       "en": {
         "title": "National Zoological Park",
@@ -1032,7 +1574,18 @@
             "Do not offer food or cross enclosure barriers."
           ]
         ],
-        "timing": "75–120 minutes for selected enclosures using the day’s map. A full circuit takes longer."
+        "timing": "75–120 minutes for selected enclosures using the day’s map. A full circuit takes longer.",
+        "type": "National zoological park",
+        "hours": "ZOODOM lists Tuesday–Sunday, 09:00–17:00. Arrive before the ticket office closes at 15:30.",
+        "fee": "Check the zoo’s current tariff for each age group at the main entrance. Ask which services are included before joining any transport within the park.",
+        "photography": "Photograph a range map first to record where a species lives. From the marked viewing area use the exhibit landscape as a backdrop and stay behind the barrier.",
+        "lodging": "Arroyo Hondo offers the shortest approach. From the colonial city arrange the road transfer early enough for the 15:30 ticket deadline.",
+        "stops": [
+          "Arroyo Hondo entrance",
+          "Island-fauna exhibits",
+          "Signed return path"
+        ],
+        "fieldnote": "Look for the island outline on a range map rather than relying on familiar animal names. In the reptile exhibits, compare a Hispaniolan species with one whose range lies elsewhere. The comparison turns the walk into a short lesson about what an island habitat can support."
       },
       "zh": {
         "title": "国家动物园",
@@ -1049,9 +1602,21 @@
             "不要投喂，也不要越过展区隔离设施。"
           ]
         ],
-        "timing": "75–120 分钟可依当天园区地图选择若干展区，全园步行需要更久。"
+        "timing": "75–120 分钟可依当天园区地图选择若干展区，全园步行需要更久。",
+        "type": "国家动物园",
+        "hours": "园方公布周二至周日09:00–17:00开放，售票处15:30关闭，请提前抵达。",
+        "fee": "在主入口核对适用于同行人各年龄段的票价。乘坐园内交通前先问是否已含在门票内。",
+        "photography": "先拍物种分布图，记录它来自哪个区域。再在标记的观察点从护栏内选取栖息地背景，不越过动物围挡。",
+        "lodging": "住阿罗约翁多到园区较近。从殖民城出发应提早安排车辆，留出在15:30停售前到达的余量。",
+        "stops": [
+          "阿罗约翁多入口",
+          "岛屿动物展区",
+          "标识返回路线"
+        ],
+        "fieldnote": "像读地图那样看展牌，不要只凭熟悉的动物俗名猜产地。在爬行动物区，找一种分布于伊斯帕尼奥拉岛的物种，再与一种原产其他地区的物种比较，就能把普通游园变成认识岛屿生态的一段步行课。"
       }
-    }
+    },
+    "visitorSource": "https://zoodom.lat/contacto/"
   },
   "monumento-fray-antonio-montesinos": {
     "name": "Monumento Fray Antonio de Montesinos",
@@ -1077,7 +1642,18 @@
             "Desde un lateral de la plaza se recorta la mano junto al rostro sin perder el horizonte detrás."
           ]
         ],
-        "timing": "20–35 minutos para recorrer la plaza y observar la figura desde el frente y el lateral. Amplía el paseo si sigues por el Malecón."
+        "timing": "20–35 minutos para recorrer la plaza y observar la figura desde el frente y el lateral. Amplía el paseo si sigues por el Malecón.",
+        "type": "Monumento en el malecón",
+        "hours": "Acércate por el paseo público. Los actos culturales municipales pueden modificar el acceso a la plaza y a las salas interiores.",
+        "fee": "La vista desde el paseo es libre. Consulta con el organizador si una actividad dentro del monumento requiere entrada.",
+        "photography": "Desde el frente alinea la figura con el mar. De lado separa la mano alzada del rostro para que se reconozca el gesto del predicador.",
+        "lodging": "El frente marítimo conviene para una visita al atardecer. Desde la Ciudad Colonial elige un cruce señalizado de la avenida George Washington.",
+        "stops": [
+          "Cruce de la avenida George Washington",
+          "Frente de la estatua",
+          "Paseo marítimo"
+        ],
+        "fieldnote": "Entre el sermón y la estatua median siglos. El fraile habló en la ciudad colonial temprana; el monumento actual interpela a quienes llegan por el malecón. Al pasar del frente al perfil se entiende cómo la mano y la boca sugieren la voz a escala del paseo."
       },
       "en": {
         "title": "Fray Antonio de Montesinos Monument",
@@ -1094,7 +1670,18 @@
             "From the side of the plaza the hand appears beside the face with the horizon behind it."
           ]
         ],
-        "timing": "20–35 minutes for the plaza and frontal and side views of the statue. Extend the stop if continuing along the Malecón."
+        "timing": "20–35 minutes for the plaza and frontal and side views of the statue. Extend the stop if continuing along the Malecón.",
+        "type": "Waterfront monument",
+        "hours": "Approach via the public promenade. Municipal cultural events can change access to the plaza and interior rooms.",
+        "fee": "The promenade view is free. Ask the event organiser about admission to any programme inside the monument.",
+        "photography": "From the front line up the figure with the open sea. From the side separate the raised hand from the face to make the preaching gesture readable.",
+        "lodging": "Stay on the seafront for a short evening walk. From the colonial city choose a route to a marked crossing of Avenida George Washington.",
+        "stops": [
+          "George Washington Avenue crossing",
+          "Front of the statue",
+          "Seaward promenade"
+        ],
+        "fieldnote": "The sermon and the statue are separated by centuries. The friar spoke in the early colonial city, while the modern monument addresses people arriving along the waterfront. Move from front to profile to see how a hand and an open mouth convey speech at the scale of the promenade."
       },
       "zh": {
         "title": "蒙特西诺斯修士纪念碑",
@@ -1111,7 +1698,18 @@
             "从广场侧面看，手掌紧靠面部，背后仍能看到海平线。"
           ]
         ],
-        "timing": "20–35 分钟可走过广场，从正面与侧面看雕像，如继续沿海滨大道步行应另留时间。"
+        "timing": "20–35 分钟可走过广场，从正面与侧面看雕像，如继续沿海滨大道步行应另留时间。",
+        "type": "滨海纪念碑",
+        "hours": "从公共滨海步道前往。市政文化活动可能改变广场或内部空间的开放安排。",
+        "fee": "从公共步道欣赏雕塑免费。纪念设施内部的活动若需入场票，由当场主办方说明。",
+        "photography": "从正面让人物与海平线同框；沿广场边侧移，将举起的手与面部轮廓分开，布道动作才会明显。",
+        "lodging": "住海滨方便黄昏短途步行。住殖民城则应选定乔治·华盛顿大道上的标识过街点，再走向雕塑。",
+        "stops": [
+          "乔治·华盛顿大道过街点",
+          "雕像正面",
+          "临海步道"
+        ],
+        "fieldnote": "布道与雕像之间相隔数百年。修士当年面对的是早期殖民城中的听众，现代纪念碑面对的却是从海滨步道走来的游客。从正面移到侧面，会看到手势和张开的嘴如何在这座巨大雕塑上表现声音。"
       }
     }
   }

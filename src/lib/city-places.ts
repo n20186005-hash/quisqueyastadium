@@ -7,11 +7,19 @@ type Text = {
   manager: string;
   faq: string[][];
   timing: string;
+  type: string;
+  stops: string[];
+  fieldnote: string;
+  hours: string;
+  fee: string;
+  photography: string;
+  lodging: string;
 };
 export type CityPlace = {
   name: string;
   address: string;
   source: string;
+  visitorSource?: string;
   photoCredit: string;
   photoSource: string;
   image: string;

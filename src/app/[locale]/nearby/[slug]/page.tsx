@@ -5,6 +5,7 @@ import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import Hero from '@/components/Hero';
 import { SITE_URL } from '@/lib/attraction';
 import { nearbyGuides, nearbyPhotoSrcSet } from '@/lib/nearby-guides';
 import { nearbyVisitDetails, originalGuideExtras } from '@/lib/nearby-visit-details';
@@ -65,18 +66,11 @@ export default async function NearbyGuidePage({ params }: Params) {
   const faq = details.faq || originalExtras?.faq;
   const other = (Object.keys(nearbyGuides) as Slug[]).filter(key => key !== slug);
   return <>
-    <Header />
-    <main className="pt-28 pb-20 px-4" style={{ background: 'var(--bg-primary)' }}>
-      <article className="max-w-4xl mx-auto">
-        <nav className="text-sm mb-7" style={{ color: 'var(--accent)' }}><a href={`/${locale}`}>{ui.home}</a> / {ui.around}</nav>
-        <h1 className="font-display text-4xl sm:text-5xl font-bold mb-4">{info.title}</h1>
-        <p className="text-xl mb-6" style={{ color: 'var(--text-secondary)' }}>{info.subtitle}</p>
-        <div className="flex flex-wrap items-center gap-3 mb-6 text-sm">
-          <a href={guide.maps} target="_blank" rel="noopener noreferrer" className="rounded-full px-4 py-2 font-semibold" style={{ background: 'var(--bg-tertiary)', color: 'var(--accent)', border: '1px solid var(--border-color)' }}>{ui.maps}</a>
-          <span className="rounded-full px-4 py-2" style={{ background: 'var(--bg-tertiary)', color: 'var(--text-secondary)' }}>{practical?.type}</span>
-          <span className="rounded-full px-4 py-2" style={{ background: 'var(--bg-tertiary)', color: 'var(--text-secondary)' }}>{practical?.duration}</span>
-          <a href={guide.maps} target="_blank" rel="noopener noreferrer" className="hover:underline" style={{ color: 'var(--accent)' }}>{extra.reviewsLink}</a>
-        </div>
+    <Header overHero />
+    <main style={{ background: 'var(--bg-primary)' }}>
+      <Hero place={{ title: info.title, subtitle: info.subtitle, image: guide.image, imageSet: nearbyPhotoSrcSet(slug), alt: guide.name, hours: practical.hours, reviews: ui.rating, maps: guide.maps }} />
+      <article className="max-w-4xl mx-auto px-4 pt-14 pb-20">
+        <nav className="text-sm mb-7" style={{ color: 'var(--accent)' }}><a href={`/${locale}`}>{ui.home}</a> / <a href={`/${locale}#nearby`}>{ui.around}</a></nav>
         <img src={guide.image} srcSet={nearbyPhotoSrcSet(slug)} alt={guide.name} loading="eager" className="w-full max-h-[430px] object-cover rounded-2xl" />
         <div className="text-xs mt-2 mb-9" style={{ color: 'var(--text-muted)' }}><a href={guide.photoSource} target="_blank" rel="noopener noreferrer" className="hover:underline">{ui.photo} · Wikimedia Commons ↗</a></div>
         <h2 className="font-display text-2xl font-semibold mb-3">{extra.explore}</h2>
