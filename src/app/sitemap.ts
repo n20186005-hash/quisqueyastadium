@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { routing } from '@/i18n/routing';
+import { cityPlaces } from '@/lib/city-places';
 import { nearbyGuides } from '@/lib/nearby-guides';
 
 export const dynamic = 'force-static';
@@ -20,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/nuevo-estadio-quisqueya',
     '/mapa-asientos',
     '/licey-escogido',
-    ...Object.keys(nearbyGuides).map(slug => `/nearby/${slug}`),
+    ...[...Object.keys(nearbyGuides), ...Object.keys(cityPlaces)].map(slug => `/nearby/${slug}`),
   ];
 
   const sitemap: MetadataRoute.Sitemap = [];

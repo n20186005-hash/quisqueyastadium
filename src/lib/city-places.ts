@@ -1,0 +1,21 @@
+import records from './city-place-records.json';
+
+type Text = {
+  title: string;
+  intro: string;
+  walk: string;
+  manager: string;
+  faq: string[][];
+  timing: string;
+};
+export type CityPlace = {
+  name: string;
+  address: string;
+  source: string;
+  photoCredit: string;
+  photoSource: string;
+  image: string;
+  minutes: string;
+  localized: Record<'en' | 'es' | 'zh', Text>;
+};
+export const cityPlaces: Record<string, CityPlace> = records;

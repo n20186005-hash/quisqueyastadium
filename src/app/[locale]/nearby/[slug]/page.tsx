@@ -1,3 +1,5 @@
+import { cityPlaces } from '@/lib/city-places';
+import CityPlaceGuide from '@/components/CityPlaceGuide';
 import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
@@ -25,14 +27,15 @@ const expandedLabels = {
 } as const;
 
 export function generateStaticParams() {
-  return routing.locales.flatMap(locale => (Object.keys(nearbyGuides) as Slug[]).map(slug => ({ locale, slug })));
+  return routing.locales.flatMap(locale => [...Object.keys(nearbyGuides), ...Object.keys(cityPlaces)].map(slug => ({ locale, slug })));
 }
 export const dynamicParams = false;
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { locale, slug } = await params;
-  if (!(slug in nearbyGuides) || !(locale in labels)) return {};
-  const guide = nearbyGuides[slug as Slug];
+  if (!(locale in labels)) return {};
+  const guide = nearbyGuides[slug as Slug] || cityPlaces[slug];
+  if (!guide) return {};
   const info = guide.localized[locale as Locale];
   return {
     title: info.title,
@@ -46,8 +49,10 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 
 export default async function NearbyGuidePage({ params }: Params) {
   const { locale, slug } = await params;
-  if (!(slug in nearbyGuides) || !(locale in labels)) notFound();
+  if (!(locale in labels)) notFound();
   setRequestLocale(locale);
+  if (Object.hasOwn(cityPlaces, slug)) return <CityPlaceGuide place={cityPlaces[slug]} locale={locale as Locale} />;
+  if (!(slug in nearbyGuides)) notFound();
   const guide = nearbyGuides[slug as Slug];
   const info = guide.localized[locale as Locale];
   const ui = labels[locale as Locale];

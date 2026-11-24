@@ -1,0 +1,1118 @@
+{
+  "museo-de-las-casas-reales": {
+    "name": "Museo de las Casas Reales",
+    "address": "Calle Las Damas esquina Las Mercedes, Ciudad Colonial, Santo Domingo, República Dominicana",
+    "source": "https://museosrd.gob.do/museos/museo-de-las-casas-reales/",
+    "photoCredit": "Jean-Marc Astesana",
+    "photoSource": "https://www.visitarepublicadominicana.org/museo-de-las-casas-reales-santo-domingo",
+    "image": "/around/museo-de-las-casas-reales.webp",
+    "minutes": "45–75",
+    "localized": {
+      "es": {
+        "title": "Museo de las Casas Reales",
+        "intro": "Las salas junto al río pertenecían al aparato de gobierno de la colonia. En el siglo XVI funcionarios y jueces de la Real Audiencia trabajaban donde hoy se exponen objetos de navegación y de la vida colonial. Las dos funciones, justicia y gobierno, ayudan a entender la escala del edificio.",
+        "walk": "Desde el reloj de sol en la calle Las Damas, mira la longitud de la fachada. Entra por la puerta señalada y recorre el patio antes de las salas. Al salir, sigue al norte hacia la plaza de España para relacionar las oficinas con el puerto del Ozama.",
+        "manager": "La Dirección General de Museos gestiona el museo estatal. Consulta en su taquilla qué salas se visitan ese día.",
+        "faq": [
+          [
+            "¿Era la residencia de la familia Colón?",
+            "No. La residencia familiar era el Alcázar; aquí se concentraban la Audiencia y otras oficinas reales."
+          ],
+          [
+            "¿Dónde se distingue mejor el conjunto?",
+            "Desde la acera del reloj de sol caben varios tramos de fachada en la misma vista."
+          ]
+        ],
+        "timing": "45–75 minutos para combinar el patio y una selección de salas. Reserva el extremo largo si piensas leer los documentos."
+      },
+      "en": {
+        "title": "Museum of the Royal Houses",
+        "intro": "Officials and judges of the Royal Audiencia once worked in these rooms beside the river. The sixteenth-century complex brings two colonial functions, justice and government, under one roof. Navigation exhibits inside make more sense after seeing how close the offices stood to the port.",
+        "walk": "Start at the sundial on Calle Las Damas and take in the length of the frontage. Use the marked museum entrance and walk through the courtyard before the galleries. On leaving, turn north to Plaza de España for a view of the river approach.",
+        "manager": "The national Directorate of Museums runs this state museum. The ticket desk can identify which galleries are open that day.",
+        "faq": [
+          [
+            "Did the Columbus family live here?",
+            "Their residence was the Alcázar. This complex housed the court and royal offices."
+          ],
+          [
+            "Where can I see the whole frontage?",
+            "The pavement by the sundial gives a view across several sections at once."
+          ]
+        ],
+        "timing": "45–75 minutes to combine the courtyard with selected galleries; allow the longer estimate if you plan to read documents."
+      },
+      "zh": {
+        "title": "王室官署博物馆",
+        "intro": "临河的石建筑原是殖民政府办事的地方。十六世纪，皇家审理院的法官和行政官员在这里处理事务。先找出官署与河港的相对位置，再看馆内航海与殖民生活的展品，就能理解当年货物、文书和人员如何在城内流动。",
+        "walk": "从拉斯达马斯街的日晷前观察长立面。沿标识进入博物馆，先看庭院再进展厅。离馆后向北步行至西班牙广场，回看官署和奥萨马河的距离。",
+        "manager": "国家博物馆总局管理这座国立博物馆，当日开放展厅可向入口票务人员查询。",
+        "faq": [
+          [
+            "这是哥伦布家族的宅邸吗？",
+            "家族宅邸是附近的总督宫，这里主要是法院和王室办事机构。"
+          ],
+          [
+            "哪里适合看完整立面？",
+            "在日晷一侧的人行道上可同时看清多个区段。"
+          ]
+        ],
+        "timing": "45–75 分钟可看庭院和部分展厅；如要细读文献，请按较长时段安排。"
+      }
+    }
+  },
+  "panteon-nacional-republica-dominicana": {
+    "name": "Panteón de la Patria",
+    "address": "Calle Las Damas esquina General Luperón, Ciudad Colonial, Santo Domingo, República Dominicana",
+    "source": "https://panteondelapatriard.gob.do/pages/actividades.html",
+    "photoCredit": "Turismo RD",
+    "photoSource": "https://www.visitarepublicadominicana.org/panteon-nacional-republica-dominicana",
+    "image": "/around/panteon-nacional-republica-dominicana.webp",
+    "minutes": "15–25",
+    "localized": {
+      "es": {
+        "title": "Panteón de la Patria",
+        "intro": "La antigua iglesia jesuita conservó una nave y capillas a los lados pese a sus cambios de uso. En el siglo XX pasó a ser lugar de sepultura de figuras nacionales. El eje bajo la bóveda conduce la mirada desde el umbral hacia las tumbas y la guardia.",
+        "walk": "En Las Damas localiza el cruce con General Luperón. Espera las instrucciones de la guardia en el umbral, avanza por el paso habilitado y lee las inscripciones de ambos lados. Vuelve a la misma calle para continuar hacia las Casas Reales.",
+        "manager": "La guardia de honor controla el ingreso y el protocolo del monumento. Mantén libres los puestos de guardia.",
+        "faq": [
+          [
+            "¿Sigue siendo una parroquia?",
+            "Funciona como panteón nacional, por lo que una ceremonia puede cambiar el acceso."
+          ],
+          [
+            "¿Qué detalle recuerda el templo?",
+            "La nave central y las antiguas capillas aún ordenan el interior."
+          ]
+        ],
+        "timing": "15–25 minutos para observar la nave y leer algunas inscripciones. Durante las ceremonias aguarda la indicación de la guardia."
+      },
+      "en": {
+        "title": "National Pantheon",
+        "intro": "The former Jesuit church retains the outline of a nave and side chapels through several changes of use. In the twentieth century it became a burial place for national figures. Follow the line of the vault from the doorway to see how the tombs fit inside the earlier religious building.",
+        "walk": "Find the junction of Las Damas and General Luperón. Wait at the threshold for instructions from the guard, follow the open aisle and read inscriptions on both sides. Return to Las Damas to continue to the Royal Houses.",
+        "manager": "The honour guard handles entry and ceremonial protocol at the monument. Keep guard positions clear.",
+        "faq": [
+          [
+            "Is this still a parish church?",
+            "It serves as a national mausoleum; ceremonies can change access."
+          ],
+          [
+            "Which features come from the church?",
+            "The nave and former side chapels still shape the interior."
+          ]
+        ],
+        "timing": "15–25 minutes for the nave and a selection of inscriptions. During ceremonies wait for the guard’s direction."
+      },
+      "zh": {
+        "title": "国家先贤祠",
+        "intro": "这座建筑原为耶稣会教堂，经历多次用途变更，至今仍有中殿和两侧小堂。二十世纪改作国家人物安葬地后，墓位沿着旧教堂的轴线排列。从门口顺穹顶望进去，能看出纪念空间怎样利用了原来的布局。",
+        "walk": "从拉斯达马斯街走到与卢佩龙街交会处。在门槛外等候仪仗卫兵示意，沿开放通道察看两侧铭文，再沿原路返回拉斯达马斯街，接着走向王室官署。",
+        "manager": "仪仗卫队在现场执行入内和礼仪管理，请留出岗哨与仪式通道。",
+        "faq": [
+          [
+            "这里仍是堂区教堂吗？",
+            "如今是国家陵寝，纪念仪式可能临时改变入内安排。"
+          ],
+          [
+            "什么地方还能看出教堂格局？",
+            "中殿与两侧小堂仍清晰可辨。"
+          ]
+        ],
+        "timing": "15–25 分钟可看中殿并阅读部分铭文；仪式期间须等候卫兵指引。"
+      }
+    }
+  },
+  "museo-casa-duarte": {
+    "name": "Museo y Casa de Duarte",
+    "address": "Calle Isabel la Católica 304–308, Ciudad Colonial, Santo Domingo, República Dominicana",
+    "source": "https://institutoduartiano.gob.do/",
+    "photoCredit": "Instituto Duartiano",
+    "photoSource": "https://www.visitarepublicadominicana.org/museo-casa-duarte-santo-domingo",
+    "image": "/around/museo-casa-duarte.webp",
+    "minutes": "35–55",
+    "localized": {
+      "es": {
+        "title": "Museo Casa Duarte",
+        "intro": "La casa familiar de Juan Pablo Duarte ofrece una escala doméstica para pensar la independencia de 1844. En vez de comenzar por un monumento, aquí se entra desde una calle de viviendas. Objetos familiares y documentos acercan la trayectoria del fundador al barrio donde creció.",
+        "walk": "Sal de la plaza de España hacia Isabel la Católica y sigue hasta el conjunto 304–308. Localiza la placa del museo y empieza por la historia de la familia antes de pasar a los testimonios de la independencia. Regresa hacia la plaza para recuperar la vista del puerto.",
+        "manager": "El Instituto Duartiano tiene su sede y museo en este conjunto. Su recepción organiza el acceso a salas y los recorridos.",
+        "faq": [
+          [
+            "¿Es el mausoleo de Duarte?",
+            "Aquí se visita la casa familiar; el Altar de la Patria queda en el Parque Independencia."
+          ],
+          [
+            "¿Qué conviene leer primero?",
+            "Las fechas y nombres de la familia dan contexto a la etapa política posterior."
+          ]
+        ],
+        "timing": "35–55 minutos para seguir la historia familiar y la política. Reserva más si concertaste una visita guiada con el Instituto."
+      },
+      "en": {
+        "title": "Duarte House Museum",
+        "intro": "Juan Pablo Duarte’s family home gives the story of independence in 1844 a domestic setting. Instead of approaching a monument, visitors enter from a residential street. Family objects and documents connect the national founder’s public work with the neighbourhood of his childhood.",
+        "walk": "Walk from Plaza de España to Isabel la Católica and follow it to numbers 304–308. Find the museum plaque, then start with the family story before the materials on independence. Returning to the square brings the port back into view.",
+        "manager": "The Instituto Duartiano maintains its headquarters and museum here. Reception handles gallery access and guided visits.",
+        "faq": [
+          [
+            "Is this Duarte’s tomb?",
+            "This is the family home. The national mausoleum known as Altar de la Patria is in Independence Park."
+          ],
+          [
+            "What should I read first?",
+            "Family names and dates introduce the people behind the later political history."
+          ]
+        ],
+        "timing": "35–55 minutes for the family and political displays. Allow extra for a tour arranged with the Institute."
+      },
+      "zh": {
+        "title": "杜阿尔特故居博物馆",
+        "intro": "与宏大的独立纪念碑相比，胡安·巴勃罗·杜阿尔特的故居把1844年的独立历史放回日常生活。临街住宅的尺度、家用物件和文献相互印证，先了解家人和街区，再看政治生涯的展品，就容易辨认同一人物在两个时期的身份。",
+        "walk": "从西班牙广场转入伊莎贝尔·拉卡托利卡街，步行至304至308号的馆舍入口。入内先看家庭历史，再看独立运动文献。返回广场时可顺便观察住宅区与河港的距离。",
+        "manager": "杜阿尔特研究院的总部和博物馆设在这里，接待处负责展厅开放与导览。",
+        "faq": [
+          [
+            "这里是杜阿尔特的墓吗？",
+            "这里是家庭住宅，安葬先贤的祖国祭坛位于独立公园。"
+          ],
+          [
+            "先看哪类说明最有帮助？",
+            "先读家庭成员姓名与年代，之后的政治活动就有了背景。"
+          ]
+        ],
+        "timing": "35–55 分钟可串起家庭与政治生涯两条线索，如预约了研究院导览应另留时间。"
+      }
+    }
+  },
+  "museo-casa-tostado": {
+    "name": "Museo de la Familia Dominicana del Siglo XIX",
+    "address": "Calle Arzobispo Meriño 266 esquina Padre Billini, Ciudad Colonial, Santo Domingo, República Dominicana",
+    "source": "https://museosrd.gob.do/museos/museo-de-la-familia-dominicana/",
+    "photoCredit": "Richie Diesterheft",
+    "photoSource": "https://www.visitarepublicadominicana.org/museo-casa-tostado-santo-domingo",
+    "image": "/around/museo-casa-tostado.webp",
+    "minutes": "30–50",
+    "localized": {
+      "es": {
+        "title": "Casa del Tostado: Museo de la Familia Dominicana",
+        "intro": "Desde la calle se ve una ventana geminada de piedra que distingue esta residencia temprana. Las salas cuentan otra época: muebles y ambientes de una familia acomodada del siglo XIX. Comparar la fachada con el mobiliario evita atribuir todos los objetos al primer dueño, el escribano Francisco Tostado.",
+        "walk": "Desde el costado sur de la catedral, baja por Arzobispo Meriño hasta Padre Billini. Busca la ventana doble antes de entrar; dentro, sigue la relación entre patio y habitaciones. Sal hacia Padre Billini para continuar a los Dominicos.",
+        "manager": "El museo forma parte de la red estatal de la Dirección General de Museos. La recepción informa de los espacios disponibles.",
+        "faq": [
+          [
+            "¿Los muebles son de la época de construcción?",
+            "La exposición recrea una casa del siglo XIX dentro de una residencia mucho más antigua."
+          ],
+          [
+            "¿Qué se reconoce desde la acera?",
+            "La ventana de dos vanos tallados es la mejor referencia exterior."
+          ]
+        ],
+        "timing": "30–50 minutos para comparar la ventana, el patio y varias habitaciones amuebladas."
+      },
+      "en": {
+        "title": "Casa del Tostado: Dominican Family Museum",
+        "intro": "A carved twin window identifies this early residence before you enter. Its galleries tell a later story through the furniture and rooms of a well-to-do nineteenth-century family. Compare facade and furnishings to avoid assigning every object to the original owner, the notary Francisco Tostado.",
+        "walk": "From the cathedral’s south side follow Arzobispo Meriño to Padre Billini. Look up at the paired window before entering, then trace how rooms open onto the courtyard. Leave along Padre Billini to continue towards the Dominican convent.",
+        "manager": "This museum belongs to the state museum network under the Directorate of Museums. Reception can explain access to the rooms.",
+        "faq": [
+          [
+            "Are the furnishings as old as the house?",
+            "The display evokes a nineteenth-century household inside a much earlier residence."
+          ],
+          [
+            "What can I identify from outside?",
+            "The two carved openings of the window make the frontage easy to recognise."
+          ]
+        ],
+        "timing": "30–50 minutes to compare the carved window, courtyard and several furnished rooms."
+      },
+      "zh": {
+        "title": "托斯塔多之家与多米尼加家庭博物馆",
+        "intro": "早期石宅的双联窗从街上就能辨认，内部展陈却呈现较晚的十九世纪富裕家庭。比较窗框、庭院和家具，有助于分清房屋本身的年代与展品所属的时代。最初的主人弗朗西斯科·托斯塔多是书记官。",
+        "walk": "从主教座堂南侧沿阿尔索比斯波·梅里尼奥街走至帕德雷·比利尼街。进门前抬头看双联窗，入内留意各房间如何围绕庭院。出门沿比利尼街可接多明我会修道院。",
+        "manager": "该馆属于国家博物馆总局管理的国立馆网，展室开放范围由接待处说明。",
+        "faq": [
+          [
+            "家具与房子一样古老吗？",
+            "这里以较早的住宅为背景，呈现十九世纪家庭生活。"
+          ],
+          [
+            "路边最容易辨认什么？",
+            "同一窗框内的两个石雕窗洞是外观标志。"
+          ]
+        ],
+        "timing": "30–50 分钟可比较雕窗、庭院与数间布置了家具的房间。"
+      }
+    }
+  },
+  "casa-de-teatro": {
+    "name": "Casa de Teatro",
+    "address": "Calle Arzobispo Meriño 110, Ciudad Colonial, Santo Domingo, República Dominicana",
+    "source": "https://casadeteatro.org/",
+    "photoCredit": "Do Anh Vu",
+    "photoSource": "https://www.visitarepublicadominicana.org/casa-de-teatro-santo-domingo",
+    "image": "/around/casa-de-teatro.webp",
+    "minutes": "15–30",
+    "localized": {
+      "es": {
+        "title": "Casa de Teatro",
+        "intro": "Freddy Ginebra impulsó esta institución en 1974 como un lugar para crear teatro independiente. Su edificio en la Ciudad Colonial reúne representaciones, música y exposiciones a una escala cercana. Una cartelera de noche y una visita a una muestra diurna pueden dar experiencias muy distintas en la misma casa.",
+        "walk": "Desde Padre Billini gira por Arzobispo Meriño hacia el número 110. Lee el programa en la entrada y pregunta qué sala está abierta antes de avanzar al espacio de exposición o al asiento asignado.",
+        "manager": "Casa de Teatro, institución cultural sin fines de lucro, gestiona su programación y su propia taquilla.",
+        "faq": [
+          [
+            "¿Puedo entrar al teatro sin función?",
+            "La apertura de una exposición y la de la sala de espectáculos siguen programas diferentes."
+          ],
+          [
+            "¿Qué debo revisar en el anuncio?",
+            "Comprueba el nombre de la sala además de la fecha y la hora; la casa organiza varias actividades."
+          ]
+        ],
+        "timing": "15–30 minutos para leer la cartelera y ver una muestra breve. Para una función suma su duración anunciada."
+      },
+      "en": {
+        "title": "Casa de Teatro arts centre",
+        "intro": "Freddy Ginebra helped establish this independent theatre institution in 1974. Theatre, music and exhibitions share an intimate building in the old city. A daytime exhibition and an evening performance can reveal quite different parts of the same house; check the programme before walking over.",
+        "walk": "Turn from Padre Billini onto Arzobispo Meriño for number 110. Read the programme by the entrance and ask which room is open before heading to the exhibition space or your assigned seat.",
+        "manager": "Casa de Teatro is an independent nonprofit cultural institution. Its staff manage the programme and ticket desk.",
+        "faq": [
+          [
+            "Can I see the auditorium without a performance?",
+            "An exhibition opening and admission to the performance room follow different schedules."
+          ],
+          [
+            "What should I check on the listing?",
+            "Read the room name as well as the date and time because several activities can share the house."
+          ]
+        ],
+        "timing": "15–30 minutes for the programme and a short exhibition stop. Add the advertised running time for a performance."
+      },
+      "zh": {
+        "title": "剧院之家文化中心",
+        "intro": "弗雷迪·希内布拉于1974年推动成立这家独立剧场。在老城的同一栋建筑里，白天的展览、晚场戏剧和音乐活动可能分别使用不同房间。步行前看节目单，再根据具体场次安排到访，比只按建筑的一般开放时间更实用。",
+        "walk": "从帕德雷·比利尼街转入阿尔索比斯波·梅里尼奥街，找到110号。先看入口节目单，确认开放的房间，再到展区或按票面信息入座。",
+        "manager": "剧院之家是独立非营利文化机构，自行管理节目和售票。",
+        "faq": [
+          [
+            "没有演出可以进观众厅吗？",
+            "展览开放与观众厅进场各有安排，要分别查询。"
+          ],
+          [
+            "节目单上容易漏看什么？",
+            "除了日期和时间，还要看厅名，同一天可能有几场不同活动。"
+          ]
+        ],
+        "timing": "15–30 分钟可看节目单和小展览；观看演出须另外计算节目时长。"
+      }
+    }
+  },
+  "museo-infantil-trampolin": {
+    "name": "Museo Infantil Trampolín",
+    "address": "Casa de Bastidas, Calle Las Damas, Ciudad Colonial, Santo Domingo, República Dominicana",
+    "source": "https://trampolin.org.do/contactenos/",
+    "photoCredit": "Museo Infantil Trampolín",
+    "photoSource": "https://www.visitarepublicadominicana.org/museo-infantil-trampolin-santo-domingo",
+    "image": "/around/museo-infantil-trampolin.webp",
+    "minutes": "50–90",
+    "localized": {
+      "es": {
+        "title": "Museo Infantil Trampolín",
+        "intro": "La Casa de Bastidas enmarca un museo dedicado a aprender participando. Una sala puede tratar la Tierra y otra la luz o la convivencia. El contraste con la fachada histórica resulta especialmente visible al pasar de la calle de Las Damas a un espacio de experimentación pensado para niños.",
+        "walk": "Localiza la Casa de Bastidas en Las Damas y entra por la recepción del museo infantil. Pide la secuencia de salas disponible, elige con los niños una actividad de observación y deja tiempo para repetir un experimento antes de salir al patio.",
+        "manager": "El Museo Infantil Trampolín organiza los grupos y el acceso con su personal educativo. Confirma directamente los turnos para familias o colegios.",
+        "faq": [
+          [
+            "¿Es una visita a la vivienda histórica?",
+            "El edificio es parte del recorrido, pero la actividad central es educativa e interactiva."
+          ],
+          [
+            "¿Conviene recorrer todas las salas de prisa?",
+            "Es mejor reservar tiempo para probar una actividad y comentar el resultado en familia."
+          ]
+        ],
+        "timing": "50–90 minutos para seguir las actividades familiares sin correr entre salas. Los grupos escolares deben consultar su turno."
+      },
+      "en": {
+        "title": "Trampolín Children’s Museum",
+        "intro": "The Casa de Bastidas houses a museum built around participation. One gallery might explore Earth, another light or social life. The contrast with the historic frontage becomes clear as you step off Calle Las Damas into spaces designed for children to experiment and discuss what they see.",
+        "walk": "Find Casa de Bastidas on Las Damas and enter at the children’s museum reception. Ask which galleries are available, choose an observation activity together and allow time to repeat one experiment before returning to the courtyard.",
+        "manager": "The museum’s education and visitor teams organise group entry and activities. Ask them about family or school sessions.",
+        "faq": [
+          [
+            "Is this a historic house tour?",
+            "The building is part of the setting, but the main visit centres on interactive learning."
+          ],
+          [
+            "Should we rush through every gallery?",
+            "Allow time to try one activity twice and discuss the result as a family."
+          ]
+        ],
+        "timing": "50–90 minutes to take part without racing between rooms. School groups should check their allocated session."
+      },
+      "zh": {
+        "title": "特兰波林儿童博物馆",
+        "intro": "巴斯蒂达斯宅邸内的儿童博物馆侧重动手参与。展室可能从地球科学讲到光线和社会生活。先观察拉斯达马斯街一侧的历史立面，再走进为孩子实验和提问而设的空间，同一栋建筑的两种用途会格外清楚。",
+        "walk": "在拉斯达马斯街找到巴斯蒂达斯宅邸，从儿童馆接待处进场。先问当天开放哪些展室，与孩子选一项观察活动，留出重复一次实验的时间，再回庭院。",
+        "manager": "儿童馆教育与接待团队管理分组入场及活动，家庭或学校团体场次可直接向馆方查询。",
+        "faq": [
+          [
+            "这是历史住宅导览吗？",
+            "建筑提供背景，参观核心是互动学习。"
+          ],
+          [
+            "一定要把所有展室都走完吗？",
+            "留时间重复一项实验、一起讨论结果，更适合带孩子参观。"
+          ]
+        ],
+        "timing": "50–90 分钟可从容完成亲子体验；学校团体请先核对分配的时段。"
+      }
+    }
+  },
+  "museo-mundo-ambar": {
+    "name": "Museo Mundo del Ámbar",
+    "address": "Calle Arzobispo Meriño 452 esquina Restauración, Ciudad Colonial, Santo Domingo, República Dominicana",
+    "source": "https://amberworldmuseum.com/encuentranos/",
+    "photoCredit": "Turismo de Republica Dominicana",
+    "photoSource": "https://www.visitarepublicadominicana.org/museo-mundo-ambar-santo-domingo",
+    "image": "/around/museo-mundo-ambar.webp",
+    "minutes": "25–40",
+    "localized": {
+      "es": {
+        "title": "Museo Mundo del Ámbar",
+        "intro": "La colección permite seguir el camino de la resina fósil al objeto pulido. Mira primero el tono y la transparencia, después las inclusiones o burbujas que interrumpen el paso de la luz. Esa lectura resulta más reveladora que comparar las piezas sólo por su tamaño o su valor comercial.",
+        "walk": "Camina por Arzobispo Meriño hasta Restauración y localiza el número 452. Pregunta por la exposición del museo antes de recorrer el área comercial. Compara una muestra sin trabajar con otra pulida y vuelve a la calle para continuar por el barrio.",
+        "manager": "El Museo Mundo del Ámbar atiende directamente las visitas a su colección. Consulta con su personal el acceso a demostraciones o talleres.",
+        "faq": [
+          [
+            "¿Todas las piezas son joyas?",
+            "También se interpreta la resina como material natural y su transformación por el artesano."
+          ],
+          [
+            "¿Cómo se aprecian las inclusiones?",
+            "Mira la pieza desde más de un ángulo bajo la iluminación de la vitrina, sin tocarla."
+          ]
+        ],
+        "timing": "25–40 minutos para comparar material en bruto, inclusiones y piezas terminadas. Una demostración amplía la visita."
+      },
+      "en": {
+        "title": "Amber World Museum",
+        "intro": "The collection follows fossil resin on its way to becoming a polished object. Look first at colour and translucency, then at inclusions or bubbles interrupting the light. This gives a more rewarding comparison than judging the specimens solely by their size or commercial value.",
+        "walk": "Follow Arzobispo Meriño to Restauración and find number 452. Ask for the museum exhibition before browsing the sales area. Compare an unfinished specimen with a polished one before returning to the street.",
+        "manager": "The Amber World Museum handles visits to its collection directly. Ask staff about workshop or demonstration access.",
+        "faq": [
+          [
+            "Are all the pieces jewellery?",
+            "The displays also interpret the natural material and the way artisans work it."
+          ],
+          [
+            "How can I spot inclusions?",
+            "Look from different angles under the case lighting without touching the specimen."
+          ]
+        ],
+        "timing": "25–40 minutes to compare rough resin, inclusions and finished pieces. A demonstration adds time."
+      },
+      "zh": {
+        "title": "琥珀世界博物馆",
+        "intro": "琥珀在这里既是化石树脂，也是工艺材料。先比较颜色与透光程度，再观察内含物、气泡怎样改变光线，最后对照抛光后的表面。按这个顺序看原料和成品，比单凭大小或商品价格挑选展品，更容易理解匠人的工作。",
+        "walk": "沿阿尔索比斯波·梅里尼奥街走到雷斯陶拉西翁街口，找到452号。先询问博物馆展区，再看销售区。对比一块未加工样本和一件抛光作品，最后由原门回街面。",
+        "manager": "琥珀世界博物馆直接安排藏品参观，可向工作人员查询工艺演示与工坊开放情况。",
+        "faq": [
+          [
+            "展出的都是首饰吗？",
+            "馆内也介绍树脂材料本身以及加工过程。"
+          ],
+          [
+            "怎样观察内含物？",
+            "隔着展柜换几个角度看灯光穿过样本的变化，不用触摸。"
+          ]
+        ],
+        "timing": "25–40 分钟可比较原料、内含物和成品；如观看工艺演示需要更长时间。"
+      }
+    }
+  },
+  "casa-del-cordon": {
+    "name": "Centro Cultural Taíno Casa del Cordón",
+    "address": "Calle Isabel la Católica esquina Emiliano Tejera, Ciudad Colonial, Santo Domingo, República Dominicana",
+    "source": "https://casadelcordon.com/informacion-general",
+    "photoCredit": "Turismo de Republica Dominicana",
+    "photoSource": "https://www.visitarepublicadominicana.org/casa-del-cordon-santo-domingo",
+    "image": "/around/casa-del-cordon.webp",
+    "minutes": "40–65",
+    "localized": {
+      "es": {
+        "title": "Centro Cultural Taíno Casa del Cordón",
+        "intro": "Un cordón tallado rodea la portada de una de las primeras casas de piedra de la ciudad colonial. En el interior, una colección arqueológica centra la atención en quienes habitaban la isla antes de la conquista. Mirar primero el portal y luego las piezas ayuda a separar esas dos historias.",
+        "walk": "Desde la plaza de España sube a Isabel la Católica y busca la esquina con Emiliano Tejera. Observa el cordón desde la acera y entra por el acceso del centro cultural. Recorre la colección siguiendo las indicaciones de sala antes de regresar a la plaza.",
+        "manager": "El centro cultural organiza entradas y visitas con el auspicio del Banco Popular Dominicano. Su web publica condiciones de admisión.",
+        "faq": [
+          [
+            "¿El edificio y la colección pertenecen a la misma cultura?",
+            "La casa es colonial; los objetos interpretan culturas precolombinas de la isla."
+          ],
+          [
+            "¿Cómo reconozco la puerta?",
+            "El relieve en forma de cuerda enmarca el acceso de piedra."
+          ]
+        ],
+        "timing": "40–65 minutos para comparar el portal y recorrer la exposición arqueológica sin perder el hilo de las vitrinas."
+      },
+      "en": {
+        "title": "Casa del Cordón Taíno Cultural Centre",
+        "intro": "A carved cord frames the entrance to one of the early stone houses of the colonial city. Inside, archaeology shifts attention to the people who inhabited the island before the conquest. Studying the doorway first and the collection afterwards helps keep the stories of the building and its contents distinct.",
+        "walk": "From Plaza de España walk up to Isabel la Católica and find the corner with Emiliano Tejera. View the cord from the pavement, enter at the cultural centre reception and follow the gallery sequence before returning to the square.",
+        "manager": "The cultural centre arranges visits and tickets with support from Banco Popular Dominicano. Its own website lists admission arrangements.",
+        "faq": [
+          [
+            "Are the house and the objects from the same culture?",
+            "The house is colonial; the collection interprets the island’s pre-Columbian cultures."
+          ],
+          [
+            "How can I recognise the entrance?",
+            "A carved rope-like relief follows the outline of the stone doorway."
+          ]
+        ],
+        "timing": "40–65 minutes to compare the portal and follow the sequence of archaeological displays."
+      },
+      "zh": {
+        "title": "绳饰之家泰诺文化中心",
+        "intro": "门框周围雕刻的绳结标志着殖民时期早期石宅的入口。进入展厅，故事转向欧洲人到达以前的岛屿居民。先看殖民建筑，再看考古器物，有助于分清承载展览的房子与藏品所属的不同文化时期。",
+        "walk": "从西班牙广场上行至伊莎贝尔·拉卡托利卡街与埃米利亚诺·特赫拉街交会处。先隔人行道看绳饰，再从文化中心接待处进入，沿展陈顺序参观后返回广场。",
+        "manager": "文化中心负责票务及参观安排，获得多米尼加大众银行支持。入场条件以中心网站公布为准。",
+        "faq": [
+          [
+            "房屋和展品属于同一文化吗？",
+            "石宅属殖民时期，展品讲的是岛上前哥伦布时期的文化。"
+          ],
+          [
+            "怎么辨认入口？",
+            "门洞边缘有像粗绳一样的石雕浮饰。"
+          ]
+        ],
+        "timing": "40–65 分钟可对照门廊并按顺序看完一轮考古展陈。"
+      }
+    }
+  },
+  "convento-dominicos": {
+    "name": "Iglesia y Convento de los Dominicos",
+    "address": "Calle Padre Billini esquina Duarte, Ciudad Colonial, Santo Domingo, República Dominicana",
+    "source": "https://www.visitarepublicadominicana.org/convento-dominicos-santo-domingo",
+    "photoCredit": "XimoPons",
+    "photoSource": "https://www.visitarepublicadominicana.org/convento-dominicos-santo-domingo",
+    "image": "/around/convento-dominicos.webp",
+    "minutes": "20–35",
+    "localized": {
+      "es": {
+        "title": "Iglesia y Convento de los Dominicos",
+        "intro": "El conjunto relaciona la llegada de los predicadores dominicos con la enseñanza en Santo Domingo. En el siglo XVI el estudio conventual contó con reconocimiento universitario. Desde la plaza se distinguen el cuerpo de la iglesia y los edificios vecinos: la vida religiosa y la labor docente ocuparon espacios diferentes.",
+        "walk": "Desde el Parque Duarte cruza al lado de la iglesia por Padre Billini. Mira primero la fachada completa, acércate a la portada sin bloquearla y entra sólo cuando el culto lo permita. Termina el paseo junto a la plaza para observar el conjunto a distancia.",
+        "manager": "La comunidad dominica organiza el culto y el acceso al templo. Los espacios internos de la comunidad tienen acceso propio.",
+        "faq": [
+          [
+            "¿Es aquí donde funciona hoy el campus universitario?",
+            "La relación es histórica; el campus principal de la UASD está en otra zona."
+          ],
+          [
+            "¿Qué se puede ver entre celebraciones?",
+            "La relación entre plaza, portal y volumen del templo se aprecia bien desde el exterior."
+          ]
+        ],
+        "timing": "20–35 minutos para observar la fachada desde el parque y hacer una visita breve al templo cuando esté abierto."
+      },
+      "en": {
+        "title": "Dominican Church and Convent",
+        "intro": "This complex connects the arrival of Dominican preachers with the history of higher education in Santo Domingo. In the sixteenth century the convent’s school received university recognition. Look from the square to distinguish the church from neighbouring buildings where religious life and teaching occupied different spaces.",
+        "walk": "From Parque Duarte approach the church on Padre Billini. Take in the full facade before walking up to the portal, keeping the doorway clear. Enter when worship permits and finish back in the square to view the complex from a distance.",
+        "manager": "The Dominican religious community organises services and entry to the church. Its private convent spaces have separate access.",
+        "faq": [
+          [
+            "Does the modern university have its main campus here?",
+            "The link is historical. The main UASD campus is elsewhere in the city."
+          ],
+          [
+            "What can I see between services?",
+            "The square offers a clear view of how the portal and church volume fit into the block."
+          ]
+        ],
+        "timing": "20–35 minutes for the facade from the park and a short church visit if open."
+      },
+      "zh": {
+        "title": "多明我会教堂与修道院",
+        "intro": "在圣多明各，修会的到来与高等教育的发展在这处建筑群相交。修道院学校于十六世纪取得大学资格。从广场看，教堂主体与相邻房舍各占不同空间，有助于区分当年的宗教生活与讲学活动。",
+        "walk": "从杜阿尔特公园沿帕德雷·比利尼街接近教堂。先退后观察整体立面，再靠近门廊，给进出者留出通道。礼拜允许时可入内，最后回到广场看整组建筑。",
+        "manager": "多明我会团体安排礼拜与教堂开放，修院内部生活空间另有出入规定。",
+        "faq": [
+          [
+            "现在的大学主校区还在这里吗？",
+            "二者是历史渊源，如今圣多明各自治大学主校区位于城内其他地段。"
+          ],
+          [
+            "礼拜期间能看什么？",
+            "留在广场可清楚看到门廊、教堂体量与整条街的关系。"
+          ]
+        ],
+        "timing": "20–35 分钟可从公园观察立面，开放时也可短暂进入教堂。"
+      }
+    }
+  },
+  "iglesia-las-mercedes": {
+    "name": "Iglesia de Nuestra Señora de las Mercedes",
+    "address": "Calle Las Mercedes esquina José Reyes, Ciudad Colonial, Santo Domingo, República Dominicana",
+    "source": "https://www.visitarepublicadominicana.org/iglesia-las-mercedes-santo-domingo",
+    "photoCredit": "Rosa M. Reynoso Robiou",
+    "photoSource": "https://www.visitarepublicadominicana.org/iglesia-las-mercedes-santo-domingo",
+    "image": "/around/iglesia-las-mercedes.webp",
+    "minutes": "15–30",
+    "localized": {
+      "es": {
+        "title": "Iglesia de Nuestra Señora de las Mercedes",
+        "intro": "El templo del siglo XVI conserva una escala distinta de las pequeñas capillas del barrio. Tras los daños del ataque de 1586 fue restaurado. Sigue con la vista los contrafuertes desde la calle: dentro, las capillas entre esos apoyos marcan los costados de la nave abovedada.",
+        "walk": "En la esquina de Las Mercedes y José Reyes retrocede unos pasos para ver los apoyos laterales. Entra por el acceso parroquial cuando esté abierto y mira desde el fondo de la nave hacia el presbiterio. Vuelve a José Reyes hacia Padre Billini.",
+        "manager": "La parroquia de Nuestra Señora de las Mercedes coordina el culto y el acceso. Respeta su calendario antes de recorrer las capillas.",
+        "faq": [
+          [
+            "¿Por qué se ven capillas entre los soportes?",
+            "El templo aprovecha los espacios entre contrafuertes para distribuirlas a ambos lados de la nave."
+          ],
+          [
+            "¿Qué destaca sobre el presbiterio?",
+            "Una bóveda con nervaduras en forma de concha distingue ese extremo del templo."
+          ]
+        ],
+        "timing": "15–30 minutos para mirar los contrafuertes y la bóveda. Si sólo ves el exterior, usa la estimación corta."
+      },
+      "en": {
+        "title": "Our Lady of Mercy Church",
+        "intro": "The sixteenth-century church has a different scale from the neighbourhood’s small chapels. Restored after the attack of 1586, it still provides an architectural clue on its street front. Trace the buttresses outside: on the inside, chapels between those supports articulate the edges of the vaulted nave.",
+        "walk": "At Las Mercedes and José Reyes stand back to see the side supports. Use the parish entrance when open and look from the rear of the nave towards the sanctuary. Return along José Reyes towards Padre Billini.",
+        "manager": "The parish of Nuestra Señora de las Mercedes handles worship and entry. Check the service schedule before walking through the chapels.",
+        "faq": [
+          [
+            "Why are there chapels between the supports?",
+            "The plan uses the spaces between buttresses to accommodate chapels on the sides of the nave."
+          ],
+          [
+            "What distinguishes the sanctuary?",
+            "Look up for the shell-like ribbed vault over this part of the church."
+          ]
+        ],
+        "timing": "15–30 minutes to see the buttresses and vault. Use the short estimate for an exterior-only stop."
+      },
+      "zh": {
+        "title": "仁慈圣母教堂",
+        "intro": "这座十六世纪教堂的规模明显大于街区内的小礼拜堂。1586年袭击造成破坏后，建筑经过修复。从街面找到侧墙扶壁，再到内部对应位置看小堂，就能理解承重结构怎样决定拱顶中殿两旁的布局。",
+        "walk": "在拉斯梅塞德斯街与何塞·雷耶斯街交会处后退几步观察侧墙。开放时从堂区入口进入，从中殿后部望向祭台，离开后可沿雷耶斯街走向比利尼街。",
+        "manager": "仁慈圣母堂区安排礼拜和入内参观，走访小堂应避开宗教活动。",
+        "faq": [
+          [
+            "为什么小堂分布在支撑结构之间？",
+            "建筑利用扶壁间的空隙在中殿两侧设置小堂。"
+          ],
+          [
+            "祭台上方有什么识别特征？",
+            "注意呈贝壳形展开的带肋拱顶。"
+          ]
+        ],
+        "timing": "15–30 分钟可对照扶壁与拱顶，只看外观时按较短时段安排。"
+      }
+    }
+  },
+  "iglesia-del-convento-regina-angelorum": {
+    "name": "Iglesia Regina Angelorum",
+    "address": "Calle Padre Billini esquina José Reyes, Ciudad Colonial, Santo Domingo, República Dominicana",
+    "source": "https://ordendemaltadominicana.org/aportes-de-la-orden/iglesia-regina-angelorum/",
+    "photoCredit": "XimoPons",
+    "photoSource": "https://www.visitarepublicadominicana.org/iglesia-del-convento-regina-angelorum",
+    "image": "/around/iglesia-del-convento-regina-angelorum.webp",
+    "minutes": "15–25",
+    "localized": {
+      "es": {
+        "title": "Iglesia Regina Angelorum",
+        "intro": "Esta iglesia recuerda una de las primeras comunidades religiosas femeninas de la ciudad. Su frente de piedra parece tener tres entradas, pero los arcos laterales son ciegos. Distinguirlos desde la acera ayuda a leer la simetría del conjunto y a encontrar la única puerta central.",
+        "walk": "Camina por Padre Billini hasta José Reyes. Desde la esquina compara los tres arcos y busca la espadaña lateral. Acércate después al arco central; si hay misa, continúa por la acera hacia Parque Duarte y deja la visita interior para otro momento.",
+        "manager": "El templo mantiene uso litúrgico. La Orden de Malta dominicana documenta su vinculación con la iglesia; el personal del templo indica cuándo puede visitarse.",
+        "faq": [
+          [
+            "¿Se entra por los arcos laterales?",
+            "No, son vanos ciegos; el paso principal está en el centro."
+          ],
+          [
+            "¿Dónde busco las campanas?",
+            "Mira el remate lateral de la fachada, donde la espadaña las sostiene."
+          ]
+        ],
+        "timing": "15–25 minutos para observar arcos y espadaña desde Padre Billini. La participación en misa requiere su propio tiempo."
+      },
+      "en": {
+        "title": "Regina Angelorum Church",
+        "intro": "The church recalls one of the city’s earliest communities of women religious. Its stone frontage appears to offer three entrances, but the arches to either side are blind. Recognising them from the opposite pavement makes the symmetry legible and helps you locate the actual central doorway.",
+        "walk": "Follow Padre Billini to José Reyes. Compare the three arches from the corner and locate the bell gable at the side. Approach the central opening afterwards; if worship is underway, continue towards Parque Duarte and return later.",
+        "manager": "This remains a place of worship. The Dominican Order of Malta documents its ties to the church; church staff advise on entry around services.",
+        "faq": [
+          [
+            "Can I enter through a side arch?",
+            "The side arches are blind; the central arch contains the entrance."
+          ],
+          [
+            "Where should I look for the bells?",
+            "Look to the side of the facade for the raised bell gable."
+          ]
+        ],
+        "timing": "15–25 minutes to study the arches and bell gable from Padre Billini. Allow separate time for attending a service."
+      },
+      "zh": {
+        "title": "天使之后修院教堂",
+        "intro": "这座教堂见证了城内早期女性修会团体的历史。石立面看起来有三个入口，实际上两侧为封闭的盲拱，只有中间可以通行。从街对面先辨认这些细节，再靠近门口，立面的对称结构就容易理解。",
+        "walk": "沿帕德雷·比利尼街走到何塞·雷耶斯街口。在街角比较三个拱洞，找侧边竖起的钟墙，再靠近中央入口。如遇礼拜，可沿人行道先去杜阿尔特公园，稍后返回。",
+        "manager": "教堂持续用于礼拜。多米尼加马耳他骑士团有专页说明其与教堂的联系，实际入内时间由教堂现场人员安排。",
+        "faq": [
+          [
+            "可以从两侧的拱洞进门吗？",
+            "两侧是盲拱，实际入口在正中。"
+          ],
+          [
+            "钟挂在哪里？",
+            "看立面侧方高出屋顶的钟墙。"
+          ]
+        ],
+        "timing": "15–25 分钟可从比利尼街观察拱门与钟墙，如参加礼拜需另计时间。"
+      }
+    }
+  },
+  "iglesia-santa-barbara": {
+    "name": "Catedral Castrense Santa Bárbara de los Hombres de la Mar",
+    "address": "Plazoleta de Santa Bárbara, Calle Isabel la Católica, Ciudad Colonial, Santo Domingo, República Dominicana",
+    "source": "https://www.policianacional.gob.do/policia-nacional-reafirma-su-compromiso-espiritual-con-sus-miembros/",
+    "photoCredit": "Marvin del Cid",
+    "photoSource": "https://www.visitarepublicadominicana.org/iglesia-santa-barbara-santo-domingo",
+    "image": "/around/iglesia-santa-barbara.webp",
+    "minutes": "20–35",
+    "localized": {
+      "es": {
+        "title": "Catedral Castrense de Santa Bárbara",
+        "intro": "Santa Bárbara creció junto al antiguo barrio de canteros. La combinación de ladrillo y piedra, los arcos ciegos y las torres desiguales ofrecen pistas para leer una construcción transformada después de huracanes y reconstrucciones. Hoy también sirve como catedral de la diócesis castrense.",
+        "walk": "Sigue Isabel la Católica al norte desde la Casa Duarte hasta la plazuela del templo. Observa ambas torres desde el espacio abierto y después acércate para distinguir los arcos cegados. Si se permite la entrada, mira las capillas desde la nave.",
+        "manager": "La diócesis castrense y la comunidad parroquial organizan los servicios y el acceso a este templo activo.",
+        "faq": [
+          [
+            "¿Por qué aparece «Castrense» en el nombre?",
+            "Es sede de la atención litúrgica de la diócesis militar dominicana."
+          ],
+          [
+            "¿Cuál es el mejor punto para comparar las torres?",
+            "Desde la plazuela se ven simultáneamente sus alturas y sus distintos remates."
+          ]
+        ],
+        "timing": "20–35 minutos para rodear la plazuela y visitar la nave cuando esté abierta; respeta las celebraciones militares y parroquiales."
+      },
+      "en": {
+        "title": "Santa Bárbara Military Cathedral",
+        "intro": "Santa Bárbara grew up beside the old stonecutters’ quarter. Brick and stone, blind arches and uneven towers give clues to a building altered through hurricanes and rebuilding. It now also serves as the cathedral of the Dominican military diocese.",
+        "walk": "Walk north along Isabel la Católica from the Duarte House to the church square. Compare the towers from the open space before approaching the blind arches. When entry is permitted, look along the nave towards the side chapels.",
+        "manager": "The military diocese and parish community coordinate services and entry to this active church.",
+        "faq": [
+          [
+            "Why does the name include “Military”?",
+            "The church serves as the cathedral of the Dominican military diocese."
+          ],
+          [
+            "Where can I compare the towers?",
+            "From the small square you can see their differing heights and upper sections together."
+          ]
+        ],
+        "timing": "20–35 minutes for the square and an open nave. Leave space for military and parish services."
+      },
+      "zh": {
+        "title": "圣巴巴拉军中主教座堂",
+        "intro": "圣巴巴拉教堂生长在老石匠街区旁。砖石的搭配、封闭的拱洞与高低不一的双塔，使人能够辨识飓风和历次重建留下的不同痕迹。如今这里也承担多米尼加军中教区主教座堂的功能。",
+        "walk": "从杜阿尔特故居沿伊莎贝尔·拉卡托利卡街向北，步行至教堂前的小广场。先远观两塔，再走近比较盲拱，获准进入时可沿中殿看两侧小堂。",
+        "manager": "军中教区与堂区团体安排礼仪及入内活动，参观应配合当天宗教日程。",
+        "faq": [
+          [
+            "为何名称里有“军中”？",
+            "这里是多米尼加军中教区的主教座堂。"
+          ],
+          [
+            "在哪里适合比较双塔？",
+            "站在前方小广场，两塔的高度和顶部轮廓可同时入眼。"
+          ]
+        ],
+        "timing": "20–35 分钟可逛小广场并在开放时参观中殿，需避开军中及堂区仪式。"
+      }
+    }
+  },
+  "puerta-del-conde": {
+    "name": "Puerta del Conde",
+    "address": "Calle Palo Hincado frente a Calle El Conde, Parque Independencia, Santo Domingo, República Dominicana",
+    "source": "https://mide.gob.do/",
+    "photoCredit": "Richie Diesterheft",
+    "photoSource": "https://www.visitarepublicadominicana.org/puerta-del-conde-santo-domingo",
+    "image": "/around/puerta-del-conde.webp",
+    "minutes": "15–30",
+    "localized": {
+      "es": {
+        "title": "Puerta del Conde",
+        "intro": "Al final de El Conde, la calle peatonal se encuentra con una antigua entrada defensiva. Su arco y las masas de mampostería a ambos lados muestran cómo se controlaba el paso por la muralla. En 1844 este lugar quedó vinculado a la proclamación de la independencia dominicana.",
+        "walk": "Recorre El Conde hacia el oeste hasta Palo Hincado. Cruza por el paso habilitado y mira la puerta de frente antes de atravesarla si el parque está abierto. Gira después para comparar su cara urbana con la cara orientada al Parque Independencia.",
+        "manager": "La Guardia de Honor presta servicio en el Parque Independencia. El acceso al recinto puede ajustarse durante actos patrióticos.",
+        "faq": [
+          [
+            "¿Es el mismo monumento que el Altar de la Patria?",
+            "La puerta marca el acceso; el mausoleo está más adentro del parque."
+          ],
+          [
+            "¿Por dónde llegaba el recorrido urbano?",
+            "La calle El Conde conduce directamente al frente del arco desde la ciudad colonial."
+          ]
+        ],
+        "timing": "15–30 minutos para apreciar ambas caras de la puerta. Añade tiempo si continúas al mausoleo dentro del parque."
+      },
+      "en": {
+        "title": "Puerta del Conde independence gate",
+        "intro": "The pedestrian street El Conde ends at an old defensive entrance. Its arch and the masses of masonry on either side show how passage through the city wall was once controlled. In 1844 the gate became associated with the proclamation of Dominican independence.",
+        "walk": "Walk west along El Conde to Palo Hincado and use the crossing. Face the arch before going through it when the park is open. Turn back afterwards to compare the city-facing frontage with the side facing Independence Park.",
+        "manager": "The Honour Guard serves at Independence Park. Patriotic ceremonies may change access to the grounds.",
+        "faq": [
+          [
+            "Is this the same monument as the Altar de la Patria?",
+            "The gate marks the entrance; the mausoleum stands farther inside the park."
+          ],
+          [
+            "Which street follows the old approach?",
+            "El Conde leads directly to the front of the arch from the colonial city."
+          ]
+        ],
+        "timing": "15–30 minutes to view both sides of the gate. Add time for the mausoleum inside the park."
+      },
+      "zh": {
+        "title": "伯爵门",
+        "intro": "沿伯爵步行街走到尽头，原来的城防入口横在眼前。拱门两侧厚重的砌体说明城墙如何将人流收束到狭窄通道。1844年这里与多米尼加宣布独立的历史相连，同一座城门由防御设施成为国家记忆的一部分。",
+        "walk": "沿伯爵街向西走至帕洛因卡多街，按过街标识穿过车道，先正面看拱门。公园开放时再走进门洞，回身比较朝向老城与朝向独立公园的两面。",
+        "manager": "仪仗卫队在独立公园执勤，国家纪念活动期间可能调整进场路线。",
+        "faq": [
+          [
+            "这里就是祖国祭坛吗？",
+            "城门是入口，国家陵寝位于公园内部。"
+          ],
+          [
+            "从哪条街接近最容易看清城门？",
+            "伯爵步行街从殖民老城直接通向拱门正面。"
+          ]
+        ],
+        "timing": "15–30 分钟可看拱门两面；如继续走访园内陵寝，请另留时间。"
+      }
+    }
+  },
+  "museo-arte-moderno": {
+    "name": "Museo de Arte Moderno",
+    "address": "Plaza de la Cultura Juan Pablo Duarte, Avenida Pedro Henríquez Ureña, Santo Domingo, República Dominicana",
+    "source": "https://museosrd.gob.do/",
+    "photoCredit": "MNAV",
+    "photoSource": "https://www.visitarepublicadominicana.org/museo-arte-moderno-santo-domingo",
+    "image": "/around/museo-arte-moderno.webp",
+    "minutes": "45–80",
+    "localized": {
+      "es": {
+        "title": "Museo de Arte Moderno",
+        "intro": "La antigua Galería de Arte Moderno en Plaza de la Cultura convirtió la obra dominicana moderna y contemporánea en el centro de la visita. La arquitectura de José Miniño forma parte del recorrido: al pasar de la plaza a las salas cambia también la escala a la que miramos pintura y escultura.",
+        "walk": "Entra a Plaza de la Cultura por el acceso que esté abierto y sigue los rótulos del Museo de Arte Moderno. En recepción distingue la exposición temporal de las salas de colección; elige una y vuelve a la explanada para observar el edificio en conjunto.",
+        "manager": "El Museo de Arte Moderno pertenece al sistema cultural estatal. Su recepción y carteleras publican las salas y actividades accesibles.",
+        "faq": [
+          [
+            "¿Es el Museo del Hombre Dominicano?",
+            "Son instituciones distintas de la misma plaza; el MAM se dedica a las artes visuales."
+          ],
+          [
+            "¿Siempre se ven las mismas obras?",
+            "Las muestras temporales y los cambios de montaje alteran la selección visible."
+          ]
+        ],
+        "timing": "45–80 minutos para una selección de salas. Una exposición temporal extensa justifica quedarse más."
+      },
+      "en": {
+        "title": "Museum of Modern Art",
+        "intro": "The former Gallery of Modern Art at Plaza de la Cultura puts modern and contemporary Dominican work at the centre of the visit. José Miniño’s architecture is part of the experience: moving from the open square into the galleries changes the scale at which you see paintings and sculpture.",
+        "walk": "Use an open entrance to Plaza de la Cultura and follow signs for the Museo de Arte Moderno. At reception distinguish current exhibitions from collection galleries; choose one, then return outside to see the building within the plaza.",
+        "manager": "The Museum of Modern Art belongs to the state cultural system. Its reception and exhibition listings identify current galleries and events.",
+        "faq": [
+          [
+            "Is this the Museum of Dominican Man?",
+            "They are separate museums on the same plaza; the MAM focuses on visual art."
+          ],
+          [
+            "Will the same works always be on show?",
+            "Temporary exhibitions and changes of display alter what is visible."
+          ]
+        ],
+        "timing": "45–80 minutes for selected galleries. A substantial temporary exhibition warrants a longer stay."
+      },
+      "zh": {
+        "title": "现代艺术博物馆",
+        "intro": "文化广场内原名现代艺术画廊的这家馆，以多米尼加现代及当代艺术为参观主线。何塞·米尼尼奥设计的建筑本身也是看点。从开阔广场走入展厅，观察绘画和雕塑的距离随之改变，可以同时留意艺术品与所在空间。",
+        "walk": "从文化广场当天开放的入口进入，按现代艺术博物馆标识步行。到接待处先分清临时展览与馆藏展厅，择一参观，再回广场看建筑与周边场馆的位置。",
+        "manager": "现代艺术博物馆属于国家文化机构体系，接待处及展览公告提供当期开放展室与活动信息。",
+        "faq": [
+          [
+            "这里就是多米尼加人博物馆吗？",
+            "两者同在文化广场，但分属不同场馆，现代艺术馆关注视觉艺术。"
+          ],
+          [
+            "展品会一直相同吗？",
+            "临展和换展会改变当天能看到的作品。"
+          ]
+        ],
+        "timing": "45–80 分钟可参观选定展厅，遇到大型特别展览可延长停留。"
+      }
+    }
+  },
+  "palacio-bellas-artes": {
+    "name": "Palacio de Bellas Artes",
+    "address": "Avenida Máximo Gómez esquina Avenida Independencia, Santo Domingo, República Dominicana",
+    "source": "https://bellasartes.gob.do/",
+    "photoCredit": "Turismo de Republica Dominicana",
+    "photoSource": "https://www.visitarepublicadominicana.org/palacio-bellas-artes-santo-domingo",
+    "image": "/around/palacio-bellas-artes.webp",
+    "minutes": "15–30",
+    "localized": {
+      "es": {
+        "title": "Palacio de Bellas Artes",
+        "intro": "Desde 1956 el palacio reúne danza, música, teatro y enseñanza artística. Sus columnas y el volumen central forman un frente neoclásico que se entiende mejor desde la explanada que pegado a la puerta. Las salas tienen funciones diferentes, por lo que una entrada a un espectáculo no da acceso al conjunto entero.",
+        "walk": "Llega al cruce de Máximo Gómez e Independencia y usa el paso peatonal hacia la explanada. Detente frente al eje central, localiza la cartelera y sigue luego la indicación de la sala que figura en tu entrada.",
+        "manager": "La Dirección General de Bellas Artes tiene su sede en el palacio. Consulta a la taquilla del evento sobre la puerta de ingreso y los horarios.",
+        "faq": [
+          [
+            "¿Es el Teatro Nacional de Plaza de la Cultura?",
+            "Son recintos diferentes, en direcciones distintas."
+          ],
+          [
+            "¿Se pueden visitar los espacios de ensayo?",
+            "No presupongas acceso a las áreas de trabajo; pregunta en recepción por las zonas públicas del día."
+          ]
+        ],
+        "timing": "15–30 minutos para apreciar la fachada y localizar la sala. Añade la duración real de tu espectáculo."
+      },
+      "en": {
+        "title": "Palace of Fine Arts",
+        "intro": "Since 1956 the palace has brought together dance, music, theatre and arts education. Its columns and central mass form a neoclassical frontage best read from the forecourt. The rooms serve distinct purposes; a performance ticket gives access to a particular event rather than to the whole complex.",
+        "walk": "Reach the junction of Máximo Gómez and Independencia and use a pedestrian crossing to the forecourt. Stand on the central axis, find the programme board and then follow signs for the room named on your ticket.",
+        "manager": "The Directorate-General of Fine Arts is based in the palace. The event ticket desk can confirm the entrance and admission time.",
+        "faq": [
+          [
+            "Is this the National Theatre at Plaza de la Cultura?",
+            "They are separate venues at different addresses."
+          ],
+          [
+            "Can I explore rehearsal rooms?",
+            "Ask at reception about public areas; working studios are not automatically open to visitors."
+          ]
+        ],
+        "timing": "15–30 minutes to see the facade and locate the auditorium. Add the actual duration of your performance."
+      },
+      "zh": {
+        "title": "美术宫",
+        "intro": "自1956年以来，这座宫殿汇集舞蹈、音乐、戏剧与艺术教育。柱廊与中央体量组成新古典主义正面，站在前庭比贴近门口更能看清对称关系。各房间承担不同功能，一张演出票只对应具体场次和场地。",
+        "walk": "到马克西莫·戈麦斯大道与独立大道交会处，走人行横道进入前庭。先站到中轴线上看建筑，再找节目公告，按票面厅名寻找相应入口。",
+        "manager": "美术总局设于宫内，演出入口与进场时间可向相应活动的票务处查询。",
+        "faq": [
+          [
+            "这是文化广场的国家剧院吗？",
+            "它们是两个不同场馆，地址也不同。"
+          ],
+          [
+            "可以参观排练室吗？",
+            "工作空间不一定开放，请先向接待处查询当天的公共区域。"
+          ]
+        ],
+        "timing": "15–30 分钟可看立面并找好剧场入口，另加所选演出的实际时长。"
+      }
+    }
+  },
+  "los-tres-ojos": {
+    "name": "Monumento Natural Los Tres Ojos",
+    "address": "Acceso Los Tres Ojos, Avenida Las Américas, Parque Mirador del Este, Santo Domingo Este, República Dominicana",
+    "source": "https://ambiente.gob.do/",
+    "photoCredit": "Raunov",
+    "photoSource": "https://www.visitarepublicadominicana.org/los-tres-ojos-santo-domingo",
+    "image": "/around/los-tres-ojos.webp",
+    "minutes": "50–90",
+    "localized": {
+      "es": {
+        "title": "Monumento Natural Los Tres Ojos",
+        "intro": "En el relieve calizo de Santo Domingo Este, una serie de escaleras desciende del parque arbolado a lagos de agua dulce. La vista cambia con la luz que entra por las aberturas del techo. El nombre alude a tres lagos interiores, aunque el conjunto incluye otra masa de agua abierta al cielo.",
+        "walk": "Desde el acceso señalizado junto al Mirador del Este pasa por la taquilla y desciende por los escalones habilitados. Detente en los descansos para comparar la luz de cada lago; antes de seguir hacia el último, considera la subida de regreso por la misma escalera.",
+        "manager": "El área protegida está bajo el Ministerio de Medio Ambiente y Recursos Naturales. El personal de entrada indica tramos abiertos y condiciones de cualquier cruce adicional.",
+        "faq": [
+          [
+            "¿Es un lugar para nadar?",
+            "El recorrido es de observación y no se permite el baño en los lagos."
+          ],
+          [
+            "¿Sirve un paseo corto para todos?",
+            "Hay escalones y desniveles pronunciados; consulta en la entrada qué miradores son alcanzables para tu grupo."
+          ]
+        ],
+        "timing": "50–90 minutos para bajar y volver a subir con pausas. El recorrido y los posibles cruces dependen de los tramos abiertos."
+      },
+      "en": {
+        "title": "Los Tres Ojos Natural Monument",
+        "intro": "In the limestone landscape of Santo Domingo Este, stairs drop from a wooded park to freshwater lakes. Light entering through openings overhead changes the colour and mood of each stop. The name refers to three inner lakes, although the system includes another body of water open to the sky.",
+        "walk": "Use the signed entrance near Mirador del Este, pass the ticket desk and descend on the marked steps. Pause on the landings to compare the light at each lake. Before continuing to the last one, allow for climbing back up the same stairs.",
+        "manager": "The protected area comes under the Ministry of Environment and Natural Resources. Entrance staff advise on accessible sections and conditions for any extra crossing.",
+        "faq": [
+          [
+            "Can visitors swim?",
+            "This is a sightseeing route and bathing in the lakes is prohibited."
+          ],
+          [
+            "Is the short walk suitable for everyone?",
+            "There are steep changes of level. Ask at the entrance which viewpoints your group can reach."
+          ]
+        ],
+        "timing": "50–90 minutes for the descent and climb back with pauses. Available routes and crossings depend on open sections."
+      },
+      "zh": {
+        "title": "三眼洞自然纪念地",
+        "intro": "在圣多明各东部的石灰岩地貌中，楼梯从林地公园一路下降，通往地下淡水湖。顶部开口让每一处湖面的光线有所不同。名称所指的是洞内的三个湖，整个系统还包括一处上方敞开的水面。",
+        "walk": "从东部观景公园附近有标识的入口购票，沿开放台阶下行。可在平台停步比较各湖的采光，继续去最后一处之前先估算沿原路爬上楼梯所需体力。",
+        "manager": "保护区归环境与自然资源部管理，入口工作人员说明当天开放区段与额外渡行条件。",
+        "faq": [
+          [
+            "可以下湖游泳吗？",
+            "这里是观景路线，湖内禁止游泳。"
+          ],
+          [
+            "路程短就适合所有人吗？",
+            "沿途有明显高差和陡阶，入场时可先问适合同行者的观景点。"
+          ]
+        ],
+        "timing": "50–90 分钟可安排下行、停步观湖和返回楼梯，开放段与渡行安排会影响时长。"
+      }
+    }
+  },
+  "zoologico-de-santo-domingo": {
+    "name": "Parque Zoológico Nacional Arq. Manuel Valverde Podestá",
+    "address": "Avenida La Vega Real, Arroyo Hondo, Santo Domingo, República Dominicana",
+    "source": "https://ambiente.gob.do/sobre-nosotros/dependencias/",
+    "photoCredit": "Goku Abreu",
+    "photoSource": "https://www.visitarepublicadominicana.org/zoologico-de-santo-domingo",
+    "image": "/around/zoologico-de-santo-domingo.webp",
+    "minutes": "75–120",
+    "localized": {
+      "es": {
+        "title": "Parque Zoológico Nacional Arq. Manuel Valverde Podestá",
+        "intro": "El zoológico nacional abrió en 1975 en Arroyo Hondo. Entre especies de otras regiones, busca las referencias a La Española en los paneles de reptiles y aves. Comparar los mapas de distribución permite distinguir una especie propia de la isla de otra introducida en el recorrido desde un continente distinto.",
+        "walk": "Accede por la avenida La Vega Real y pide el plano en la entrada. Marca primero una sección de fauna insular, sigue sólo los senderos públicos y regresa por la ruta indicada para no convertir una visita breve en un circuito completo.",
+        "manager": "El Parque Zoológico Nacional, institución vinculada al Ministerio de Medio Ambiente, administra recintos, educación y acceso. En taquilla se informa de los trayectos disponibles.",
+        "faq": [
+          [
+            "¿Cómo identifico fauna de la isla?",
+            "Busca La Española en el mapa de distribución del panel y compara los nombres científicos."
+          ],
+          [
+            "¿Puedo acercarme a la barrera para alimentar animales?",
+            "No les des comida ni cruces las separaciones de los recintos."
+          ]
+        ],
+        "timing": "75–120 minutos para una selección de recintos según el mapa del día. Un circuito completo necesita más tiempo."
+      },
+      "en": {
+        "title": "National Zoological Park",
+        "intro": "The national zoo opened in Arroyo Hondo in 1975. Among animals from other regions, look for Hispaniola on the distribution panels for reptiles and birds. Comparing the maps distinguishes an island species from one encountered on the same route but native to another continent.",
+        "walk": "Use the entrance on Avenida La Vega Real and collect a map. Pick an island-fauna section first, keep to the public paths and check the marked return route so a short visit need not become a complete circuit.",
+        "manager": "The National Zoological Park, affiliated with the Environment Ministry, manages enclosures, education and admission. Its ticket desk explains available routes.",
+        "faq": [
+          [
+            "How do I recognise fauna from the island?",
+            "Look for Hispaniola on the range map and compare scientific names on the labels."
+          ],
+          [
+            "Can visitors feed animals at the barriers?",
+            "Do not offer food or cross enclosure barriers."
+          ]
+        ],
+        "timing": "75–120 minutes for selected enclosures using the day’s map. A full circuit takes longer."
+      },
+      "zh": {
+        "title": "国家动物园",
+        "intro": "国家动物园于1975年在阿罗约翁多开放。展区内既有外来动物，也有伊斯帕尼奥拉岛的鸟类和爬行动物。对照标牌上的分布图与学名，就能分清哪些物种原生于岛上，哪些虽然在同一条路线出现，故乡却在另一片大陆。",
+        "walk": "从拉韦加雷亚尔大道的园门进入，先拿导览图，选一个岛屿动物展区作为起点。沿公共步道步行，在岔路处核对回程指引，避免短程参观变成全园绕行。",
+        "manager": "国家动物园是环境部所属机构，负责动物展区、教育和接待。当天开放路线可向票务处查询。",
+        "faq": [
+          [
+            "怎样辨认岛屿原生动物？",
+            "看标牌分布图是否标出伊斯帕尼奥拉岛，再对照学名。"
+          ],
+          [
+            "可以隔着围栏喂食吗？",
+            "不要投喂，也不要越过展区隔离设施。"
+          ]
+        ],
+        "timing": "75–120 分钟可依当天园区地图选择若干展区，全园步行需要更久。"
+      }
+    }
+  },
+  "monumento-fray-antonio-montesinos": {
+    "name": "Monumento Fray Antonio de Montesinos",
+    "address": "Avenida George Washington, paseo frente al monumento de Montesinos, Ciudad Colonial, Santo Domingo, República Dominicana",
+    "source": "https://adn.gob.do/",
+    "photoCredit": "Turismo de Republica Dominicana",
+    "photoSource": "https://www.visitarepublicadominicana.org/monumento-fray-antonio-montesinos-santo-domingo",
+    "image": "/around/monumento-fray-antonio-montesinos.webp",
+    "minutes": "20–35",
+    "localized": {
+      "es": {
+        "title": "Monumento a Fray Antonio de Montesinos",
+        "intro": "La figura frente al Caribe recuerda el sermón de Adviento de 1511 en defensa de los pueblos indígenas sometidos al régimen colonial. México donó el monumento, inaugurado en 1983. Mira cómo el gesto de la mano convierte la predicación en una silueta que se distingue incluso desde lejos.",
+        "walk": "Baja desde la Ciudad Colonial hasta la avenida George Washington y cruza por el paso autorizado hacia la plaza del monumento. Acércate primero de frente y desplázate luego por el paseo para ver el perfil de la figura contra el mar.",
+        "manager": "El Ayuntamiento del Distrito Nacional gestiona el espacio municipal y sus usos culturales. Las actividades programadas pueden limitar las áreas interiores.",
+        "faq": [
+          [
+            "¿El sermón se pronunció sobre este pedestal?",
+            "La escultura es una conmemoración moderna de la prédica de 1511."
+          ],
+          [
+            "¿Desde dónde se entiende el gesto?",
+            "Desde un lateral de la plaza se recorta la mano junto al rostro sin perder el horizonte detrás."
+          ]
+        ],
+        "timing": "20–35 minutos para recorrer la plaza y observar la figura desde el frente y el lateral. Amplía el paseo si sigues por el Malecón."
+      },
+      "en": {
+        "title": "Fray Antonio de Montesinos Monument",
+        "intro": "The figure facing the Caribbean recalls the Advent sermon of 1511 defending indigenous people subjected to the colonial system. Mexico donated the monument, inaugurated in 1983. Notice how the hand gesture turns the act of preaching into a silhouette legible even at a distance.",
+        "walk": "Walk down from the colonial city to Avenida George Washington and use a marked crossing to reach the monument plaza. Approach from the front, then move along the promenade to see the figure in profile against the sea.",
+        "manager": "The National District municipality administers the municipal space and its cultural uses. Scheduled activities can affect access to interior areas.",
+        "faq": [
+          [
+            "Was the sermon delivered on this pedestal?",
+            "The sculpture is a modern commemoration of the 1511 sermon."
+          ],
+          [
+            "Where is the gesture easiest to see?",
+            "From the side of the plaza the hand appears beside the face with the horizon behind it."
+          ]
+        ],
+        "timing": "20–35 minutes for the plaza and frontal and side views of the statue. Extend the stop if continuing along the Malecón."
+      },
+      "zh": {
+        "title": "蒙特西诺斯修士纪念碑",
+        "intro": "面向加勒比海的雕像纪念1511年将临期的一篇布道，讲者为殖民制度下受压迫的原住民发声。雕像由墨西哥捐赠，纪念碑于1983年落成。远看举手靠近面部的轮廓，布道这一动作在海天背景中格外鲜明。",
+        "walk": "从殖民老城步行下到乔治·华盛顿大道，经有标识的过街点进入纪念广场。先从正面接近，再沿滨海步道横向移动，观察海面前的人物侧影。",
+        "manager": "国家区市政府管理市属空间和文化活动，当天活动安排可能影响室内区域开放。",
+        "faq": [
+          [
+            "当年是在这个基座上布道吗？",
+            "雕像是现代纪念物，所纪念的布道发生在1511年。"
+          ],
+          [
+            "在哪里最容易看清手势？",
+            "从广场侧面看，手掌紧靠面部，背后仍能看到海平线。"
+          ]
+        ],
+        "timing": "20–35 分钟可走过广场，从正面与侧面看雕像，如继续沿海滨大道步行应另留时间。"
+      }
+    }
+  }
+}

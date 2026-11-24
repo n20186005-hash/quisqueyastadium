@@ -1,3 +1,4 @@
+import { cityPlaces } from '@/lib/city-places';
 import { useTranslations, useMessages, useLocale } from 'next-intl';
 import { nearbyGuides } from '@/lib/nearby-guides';
 
@@ -73,8 +74,7 @@ export default function NearbySection() {
           ))}
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {(Object.keys(nearbyGuides) as Array<keyof typeof nearbyGuides>).map(slug => {
-            const guide = nearbyGuides[slug];
+          {Object.entries({...nearbyGuides, ...cityPlaces}).map(([slug, guide]) => {
             return <a key={slug} href={`/${locale}/nearby/${slug}`} className="rounded-2xl overflow-hidden transition-transform hover:-translate-y-1" style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}>
               <img src={guide.image} alt={guide.name} loading="lazy" className="w-full h-52 object-cover" />
               <div className="p-6"><h3 className="font-display text-xl font-semibold mb-2">{guide.localized[locale].title}</h3><p className="text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{guide.localized[locale].intro}</p></div>
