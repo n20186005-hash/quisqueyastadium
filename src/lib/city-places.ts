@@ -18,6 +18,7 @@ type Text = {
 export type CityPlace = {
   name: string;
   address: string;
+  mapsUrl?: string;
   source: string;
   visitorSource?: string;
   photoCredit: string;

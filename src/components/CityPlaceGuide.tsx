@@ -21,8 +21,8 @@ function Section({title, children}: {title: string; children: ReactNode}) {
 export default function CityPlaceGuide({place, locale}: {place: CityPlace; locale: Locale}) {
   const text = place.localized[locale];
   const ui = labels[locale];
-  const map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(place.name + ', ' + place.address);
-  const route = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(place.name + ', ' + place.address);
+  const map = place.mapsUrl ?? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(place.name + ', ' + place.address);
+  const route = place.mapsUrl ?? 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(place.name + ', ' + place.address);
   const questions = [...text.faq, [ui.duration, text.timing]];
   const places = Object.entries(cityPlaces);
   const index = places.findIndex(([, other]) => other === place);
