@@ -399,7 +399,7 @@
   "amenities": {
     "title": "Amenities & Practical Facilities",
     "subtitle": "Practical guidance on restrooms, parking, dining, accommodation, shopping, fuel and more near the stadium.",
-    "disclaimer": "Neutrality note: This is an independent, non-profit educational website. We do not recommend any specific business. The list below only describes the general types of facilities available, so you can choose freely according to your own needs.",
+    "disclaimer": "Neutrality note: This is an independent educational website. We do not recommend any specific business. The list below only describes the general types of facilities available, so you can choose freely according to your own needs.",
     "categories": [
       {
         "id": "wc",
@@ -460,7 +460,7 @@
   "story": {
     "title": "Story & Culture: From Quisqueya to Juan Marichal",
     "subtitle": "How a 1955 ballpark became one of the living cathedrals of Dominican baseball",
-    "note": "Educational note: this page is an independent, non-profit resource. Historical details follow public records and official sources, and may evolve over time.",
+    "note": "Educational note: this page is an independent resource. Historical details follow public records and official sources, and may evolve over time.",
     "parts": [
       {
         "heading": "A Name That Means 'Mother of All Lands'",

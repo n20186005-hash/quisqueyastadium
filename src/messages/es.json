@@ -399,7 +399,7 @@
   "amenities": {
     "title": "Servicios e Información Práctica",
     "subtitle": "Guía práctica de baños, estacionamiento, restaurantes, alojamiento, compras, combustible y más cerca del estadio.",
-    "disclaimer": "Nota de neutralidad: este sitio es un sitio web educativo independiente y sin fines de lucro. No recomendamos ningún negocio específico. La siguiente lista solo describe los tipos generales de instalaciones disponibles, para que usted elija libremente según sus necesidades.",
+    "disclaimer": "Nota de neutralidad: este sitio es un sitio web educativo independiente. No recomendamos ningún negocio específico. La siguiente lista solo describe los tipos generales de instalaciones disponibles, para que usted elija libremente según sus necesidades.",
     "categories": [
       {
         "id": "wc",
@@ -460,7 +460,7 @@
   "story": {
     "title": "Historia y Cultura: de Quisqueya a Juan Marichal",
     "subtitle": "Cómo un estadio de 1955 se convirtió en una de las catedrales vivas del béisbol dominicano",
-    "note": "Nota educativa: esta página es un recurso independiente y sin fines de lucro. Los datos históricos siguen registros públicos y fuentes oficiales y pueden evolucionar con el tiempo.",
+    "note": "Nota educativa: esta página es un recurso independiente. Los datos históricos siguen registros públicos y fuentes oficiales y pueden evolucionar con el tiempo.",
     "parts": [
       {
         "heading": "Un Nombre que Significa 'Madre de Todas las Tierras'",

@@ -117,6 +117,11 @@ export default async function LocaleLayout({ children, params }: Props) {
 
   return (
     <html lang={htmlLang} suppressHydrationWarning>
+      <head>
+        <meta name="google-adsense-account" content="ca-pub-9279583389810634" />
+        {/* Raw template content prevents React from hoisting the inactive script. */}
+        <template data-adsense-disabled="" dangerouslySetInnerHTML={{ __html: '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9279583389810634" crossorigin="anonymous"></script>' }} />
+      </head>
       <body>
         {/* GA4 */}
         <Script
